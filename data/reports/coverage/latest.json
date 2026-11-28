@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "places": {
     "total": 3743,
     "visible": 3698,
@@ -11,7 +11,7 @@
     "forecastToday": 3698,
     "forecastStale": 0,
     "forecastFlat": 20,
-    "trendWeekly": 2109,
+    "trendWeekly": 1539,
     "trendBackfill": 3643,
     "blog": 3698,
     "seoulLinked": 32,
@@ -21,17 +21,17 @@
     "ggLinkedDong": 601,
     "operation": 3696,
     "operationCautionToday": 390,
-    "closedToday": 55
+    "closedToday": 122
   },
   "scores": {
     "popularity": 3643,
     "popularitySearchOnly": 0,
-    "trend": 1143,
+    "trend": 815,
     "trendMedianAdjusted": 0,
     "longTerm": 1607,
     "usualToday": {
-      "history": 3518,
-      "history_provisional": 180
+      "history": 3493,
+      "history_provisional": 205
     },
     "patternBasisToday": {
       "category": 2134,
@@ -46,159 +46,159 @@
     "street_market"
   ],
   "typesByDate": {
-    "2026-11-28": {
-      "famous_spot": 137,
-      "moderate_hotspot": 174,
-      "timing_game": 125,
-      "early_hotspot": 6,
-      "time_slot": 10,
-      "hidden_classic": 17,
-      "hidden_classic_candidates": 0,
-      "insufficient_any": 2648,
-      "recommended": 400
-    },
     "2026-11-29": {
-      "famous_spot": 190,
-      "moderate_hotspot": 229,
+      "famous_spot": 191,
+      "moderate_hotspot": 231,
       "timing_game": 83,
-      "early_hotspot": 7,
+      "early_hotspot": 5,
       "time_slot": 10,
       "hidden_classic": 25,
       "hidden_classic_candidates": 0,
-      "insufficient_any": 2600,
-      "recommended": 457
+      "insufficient_any": 2879,
+      "recommended": 456
     },
     "2026-11-30": {
-      "famous_spot": 263,
+      "famous_spot": 262,
       "moderate_hotspot": 293,
       "timing_game": 8,
-      "early_hotspot": 10,
+      "early_hotspot": 7,
       "time_slot": 6,
       "hidden_classic": 60,
       "hidden_classic_candidates": 1,
-      "insufficient_any": 2343,
-      "recommended": 524
+      "insufficient_any": 2589,
+      "recommended": 519
     },
     "2026-12-01": {
       "famous_spot": 347,
       "moderate_hotspot": 188,
       "timing_game": 68,
-      "early_hotspot": 9,
+      "early_hotspot": 7,
       "time_slot": 7,
       "hidden_classic": 83,
       "hidden_classic_candidates": 5,
-      "insufficient_any": 2626,
-      "recommended": 601
+      "insufficient_any": 2909,
+      "recommended": 602
     },
     "2026-12-02": {
       "famous_spot": 352,
       "moderate_hotspot": 164,
       "timing_game": 83,
-      "early_hotspot": 9,
+      "early_hotspot": 7,
       "time_slot": 7,
       "hidden_classic": 87,
       "hidden_classic_candidates": 5,
-      "insufficient_any": 2678,
+      "insufficient_any": 2968,
       "recommended": 605
     },
     "2026-12-03": {
       "famous_spot": 354,
-      "moderate_hotspot": 181,
+      "moderate_hotspot": 182,
       "timing_game": 85,
-      "early_hotspot": 10,
+      "early_hotspot": 7,
       "time_slot": 7,
       "hidden_classic": 87,
       "hidden_classic_candidates": 4,
-      "insufficient_any": 2683,
-      "recommended": 622
+      "insufficient_any": 2973,
+      "recommended": 623
     },
     "2026-12-04": {
       "famous_spot": 346,
-      "moderate_hotspot": 219,
+      "moderate_hotspot": 216,
       "timing_game": 106,
-      "early_hotspot": 10,
+      "early_hotspot": 7,
       "time_slot": 7,
       "hidden_classic": 80,
       "hidden_classic_candidates": 2,
-      "insufficient_any": 2687,
-      "recommended": 647
+      "insufficient_any": 2978,
+      "recommended": 643
     },
     "2026-12-05": {
       "famous_spot": 265,
-      "moderate_hotspot": 301,
-      "timing_game": 1031,
-      "early_hotspot": 6,
+      "moderate_hotspot": 300,
+      "timing_game": 1005,
+      "early_hotspot": 4,
       "time_slot": 10,
       "hidden_classic": 42,
       "hidden_classic_candidates": 1,
-      "insufficient_any": 2647,
-      "recommended": 1272
+      "insufficient_any": 2932,
+      "recommended": 1250
     },
     "2026-12-06": {
       "famous_spot": 307,
-      "moderate_hotspot": 348,
+      "moderate_hotspot": 345,
       "timing_game": 814,
-      "early_hotspot": 7,
+      "early_hotspot": 5,
       "time_slot": 10,
       "hidden_classic": 55,
       "hidden_classic_candidates": 1,
-      "insufficient_any": 2597,
-      "recommended": 1176
+      "insufficient_any": 2875,
+      "recommended": 1173
     },
     "2026-12-07": {
-      "famous_spot": 280,
-      "moderate_hotspot": 151,
+      "famous_spot": 278,
+      "moderate_hotspot": 150,
       "timing_game": 27,
-      "early_hotspot": 10,
+      "early_hotspot": 7,
       "time_slot": 6,
       "hidden_classic": 75,
       "hidden_classic_candidates": 2,
-      "insufficient_any": 2337,
-      "recommended": 466
+      "insufficient_any": 2583,
+      "recommended": 464
     },
     "2026-12-08": {
       "famous_spot": 348,
       "moderate_hotspot": 172,
       "timing_game": 40,
-      "early_hotspot": 10,
+      "early_hotspot": 7,
       "time_slot": 7,
       "hidden_classic": 82,
       "hidden_classic_candidates": 2,
-      "insufficient_any": 2628,
+      "insufficient_any": 2910,
       "recommended": 570
     },
     "2026-12-09": {
       "famous_spot": 353,
       "moderate_hotspot": 172,
       "timing_game": 64,
-      "early_hotspot": 10,
+      "early_hotspot": 7,
       "time_slot": 7,
       "hidden_classic": 86,
       "hidden_classic_candidates": 3,
-      "insufficient_any": 2678,
-      "recommended": 593
+      "insufficient_any": 2968,
+      "recommended": 594
     },
     "2026-12-10": {
       "famous_spot": 351,
-      "moderate_hotspot": 206,
+      "moderate_hotspot": 207,
       "timing_game": 59,
-      "early_hotspot": 10,
+      "early_hotspot": 7,
       "time_slot": 7,
       "hidden_classic": 83,
       "hidden_classic_candidates": 2,
-      "insufficient_any": 2682,
+      "insufficient_any": 2972,
       "recommended": 611
     },
     "2026-12-11": {
       "famous_spot": 344,
-      "moderate_hotspot": 250,
+      "moderate_hotspot": 248,
       "timing_game": 69,
-      "early_hotspot": 9,
+      "early_hotspot": 6,
       "time_slot": 7,
       "hidden_classic": 77,
       "hidden_classic_candidates": 1,
-      "insufficient_any": 2687,
-      "recommended": 652
+      "insufficient_any": 2978,
+      "recommended": 648
+    },
+    "2026-12-12": {
+      "famous_spot": 250,
+      "moderate_hotspot": 297,
+      "timing_game": 887,
+      "early_hotspot": 4,
+      "time_slot": 10,
+      "hidden_classic": 44,
+      "hidden_classic_candidates": 1,
+      "insufficient_any": 2933,
+      "recommended": 1151
     }
   }
 }

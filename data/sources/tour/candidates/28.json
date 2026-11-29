@@ -1,7 +1,217 @@
 {
-  "fetchedAt": "2026-11-23T04:51:03.611+09:00",
+  "fetchedAt": "2026-11-30T04:51:14.328+09:00",
   "source": "TourAPI areaBasedList2",
   "candidates": [
+    {
+      "contentid": "129253",
+      "contenttypeid": "12",
+      "title": "실미도자연발생유원지",
+      "addr1": "인천광역시 영종구 무의동 768-5",
+      "mapx": 126.4034,
+      "mapy": 37.4035,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "155",
+      "lclsSystm1": "NA",
+      "lclsSystm2": "NA02",
+      "lclsSystm3": "NA020900",
+      "modifiedtime": "20261126162040"
+    },
+    {
+      "contentid": "3393766",
+      "contenttypeid": "12",
+      "title": "소래해넘이전망대",
+      "addr1": "인천광역시 남동구 아암대로 1454 (논현동)",
+      "mapx": 126.7269797671,
+      "mapy": 37.3872524713,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "200",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE01",
+      "lclsSystm3": "VE010200",
+      "modifiedtime": "20261126160607"
+    },
+    {
+      "contentid": "1617815",
+      "contenttypeid": "12",
+      "title": "대한민국 수준원점",
+      "addr1": "인천광역시 미추홀구 인하로 100",
+      "mapx": 126.6514677257,
+      "mapy": 37.4513384424,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "177",
+      "lclsSystm1": "HS",
+      "lclsSystm2": "HS01",
+      "lclsSystm3": "HS011200",
+      "modifiedtime": "20261126160606"
+    },
+    {
+      "contentid": "4172639",
+      "contenttypeid": "12",
+      "title": "백령성당",
+      "addr1": "인천광역시 옹진군 백령면 백령로254번길 66",
+      "mapx": 124.720017935,
+      "mapy": 37.9727214277,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "720",
+      "lclsSystm1": "HS",
+      "lclsSystm2": "HS03",
+      "lclsSystm3": "HS030400",
+      "modifiedtime": "20261126095912"
+    },
+    {
+      "contentid": "3076625",
+      "contenttypeid": "12",
+      "title": "청일조계지 경계 계단",
+      "addr1": "",
+      "mapx": null,
+      "mapy": null,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "125",
+      "lclsSystm1": "HS",
+      "lclsSystm2": "HS01",
+      "lclsSystm3": "HS011200",
+      "modifiedtime": "20261126013000"
+    },
+    {
+      "contentid": "2490886",
+      "contenttypeid": "12",
+      "title": "석모도 미네랄 온천",
+      "addr1": "인천광역시 강화군 삼산면 삼산남로 865-17",
+      "mapx": 126.3127554655,
+      "mapy": 37.6853760952,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "710",
+      "lclsSystm1": "EX",
+      "lclsSystm2": "EX05",
+      "lclsSystm3": "EX050100",
+      "modifiedtime": "20261125160456"
+    },
+    {
+      "contentid": "125567",
+      "contenttypeid": "12",
+      "title": "강화전적지",
+      "addr1": "인천광역시 강화군 강화읍 해안동로1366번길 18",
+      "mapx": 126.5160063992,
+      "mapy": 37.7335043532,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "710",
+      "lclsSystm1": "HS",
+      "lclsSystm2": "HS01",
+      "lclsSystm3": "HS010200",
+      "modifiedtime": "20261124171000"
+    },
+    {
+      "contentid": "2554180",
+      "contenttypeid": "12",
+      "title": "배다리 헌책방 골목",
+      "addr1": "인천광역시 제물포구 금곡로 3",
+      "mapx": 126.636115849,
+      "mapy": 37.4727327833,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "125",
+      "lclsSystm1": "EX",
+      "lclsSystm2": "EX06",
+      "lclsSystm3": "EX061000",
+      "modifiedtime": "20261124171000"
+    },
+    {
+      "contentid": "2767575",
+      "contenttypeid": "12",
+      "title": "논현포대근린공원",
+      "addr1": "인천광역시 남동구 논현동 648-1",
+      "mapx": 126.7061816426,
+      "mapy": 37.4035301451,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "200",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE03",
+      "lclsSystm3": "VE030400",
+      "modifiedtime": "20261124171000"
+    },
+    {
+      "contentid": "3011747",
+      "contenttypeid": "12",
+      "title": "화개정원",
+      "addr1": "인천광역시 강화군 교동면 교동동로471번길 6-58",
+      "mapx": 126.2892608897,
+      "mapy": 37.7837935024,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "710",
+      "lclsSystm1": "NA",
+      "lclsSystm2": "NA04",
+      "lclsSystm3": "NA040700",
+      "modifiedtime": "20261124171000"
+    },
+    {
+      "contentid": "125563",
+      "contenttypeid": "12",
+      "title": "강화향교",
+      "addr1": "인천광역시 강화군 강화읍 향교길 58",
+      "mapx": 126.4786761605,
+      "mapy": 37.7536706674,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "710",
+      "lclsSystm1": "HS",
+      "lclsSystm2": "HS01",
+      "lclsSystm3": "HS010900",
+      "modifiedtime": "20261124134228"
+    },
+    {
+      "contentid": "125566",
+      "contenttypeid": "12",
+      "title": "강화 홍릉",
+      "addr1": "인천광역시 강화군 강화읍 국화리",
+      "mapx": 126.4392942278,
+      "mapy": 37.7425102243,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "710",
+      "lclsSystm1": "HS",
+      "lclsSystm2": "HS01",
+      "lclsSystm3": "HS010800",
+      "modifiedtime": "20261124134206"
+    },
+    {
+      "contentid": "945420",
+      "contenttypeid": "12",
+      "title": "구 일본우선주식회사 인천지점",
+      "addr1": "인천광역시 제물포구 제물량로218번길 3 (해안동1가)",
+      "mapx": 126.6197,
+      "mapy": 37.4733,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "125",
+      "lclsSystm1": "HS",
+      "lclsSystm2": "HS01",
+      "lclsSystm3": "HS011100",
+      "modifiedtime": "20261124132902"
+    },
+    {
+      "contentid": "1231032",
+      "contenttypeid": "12",
+      "title": "흥륜사(인천)",
+      "addr1": "인천광역시 연수구 청량로70번길 40-18 (동춘동)",
+      "mapx": 126.6592389653,
+      "mapy": 37.4165726287,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "185",
+      "lclsSystm1": "HS",
+      "lclsSystm2": "HS03",
+      "lclsSystm3": "HS030100",
+      "modifiedtime": "20261124132739"
+    },
+    {
+      "contentid": "2709546",
+      "contenttypeid": "12",
+      "title": "인천항 국제여객터미널",
+      "addr1": "인천광역시 연수구 국제항만대로326번길 57",
+      "mapx": 126.6054840865,
+      "mapy": 37.4240659515,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "185",
+      "lclsSystm1": "EX",
+      "lclsSystm2": "EX07",
+      "lclsSystm3": "EX070100",
+      "modifiedtime": "20261124131808"
+    },
     {
       "contentid": "1113314",
       "contenttypeid": "12",
@@ -213,34 +423,6 @@
       "modifiedtime": "20261118101415"
     },
     {
-      "contentid": "2709546",
-      "contenttypeid": "12",
-      "title": "인천항 국제여객터미널",
-      "addr1": "인천광역시 연수구 국제항만대로326번길 57",
-      "mapx": 126.6054840865,
-      "mapy": 37.4240659515,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "185",
-      "lclsSystm1": "EX",
-      "lclsSystm2": "EX07",
-      "lclsSystm3": "EX070100",
-      "modifiedtime": "20261118101415"
-    },
-    {
-      "contentid": "1231032",
-      "contenttypeid": "12",
-      "title": "흥륜사(인천)",
-      "addr1": "인천광역시 연수구 청량로70번길 40-18 (동춘동)",
-      "mapx": 126.6592389653,
-      "mapy": 37.4165726287,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "185",
-      "lclsSystm1": "HS",
-      "lclsSystm2": "HS03",
-      "lclsSystm3": "HS030100",
-      "modifiedtime": "20261118101321"
-    },
-    {
       "contentid": "1614793",
       "contenttypeid": "12",
       "title": "강화유수부 동헌",
@@ -365,20 +547,6 @@
       "lclsSystm2": "NA02",
       "lclsSystm3": "NA020700",
       "modifiedtime": "20261116111319"
-    },
-    {
-      "contentid": "3011747",
-      "contenttypeid": "12",
-      "title": "화개정원",
-      "addr1": "인천광역시 강화군 교동면 교동동로471번길 6-58",
-      "mapx": 126.2892608897,
-      "mapy": 37.7837935024,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "710",
-      "lclsSystm1": "NA",
-      "lclsSystm2": "NA04",
-      "lclsSystm3": "NA040700",
-      "modifiedtime": "20261116105649"
     },
     {
       "contentid": "128814",
@@ -561,20 +729,6 @@
       "lclsSystm2": "EX07",
       "lclsSystm3": "EX070200",
       "modifiedtime": "20261113113351"
-    },
-    {
-      "contentid": "125563",
-      "contenttypeid": "12",
-      "title": "강화향교",
-      "addr1": "인천광역시 강화군 강화읍 향교길 58",
-      "mapx": 126.4786761605,
-      "mapy": 37.7536706674,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "710",
-      "lclsSystm1": "HS",
-      "lclsSystm2": "HS01",
-      "lclsSystm3": "HS010900",
-      "modifiedtime": "20261113113332"
     },
     {
       "contentid": "1955597",
@@ -1093,20 +1247,6 @@
       "lclsSystm2": "NA02",
       "lclsSystm3": "NA020500",
       "modifiedtime": "20261112132637"
-    },
-    {
-      "contentid": "125567",
-      "contenttypeid": "12",
-      "title": "강화전적지",
-      "addr1": "인천광역시 강화군 강화읍 해안동로1366번길 18",
-      "mapx": 126.5160063992,
-      "mapy": 37.7335043532,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "710",
-      "lclsSystm1": "HS",
-      "lclsSystm2": "HS01",
-      "lclsSystm3": "HS010200",
-      "modifiedtime": "20261112131940"
     },
     {
       "contentid": "128820",
@@ -1907,20 +2047,6 @@
       "modifiedtime": "20261111084802"
     },
     {
-      "contentid": "2554180",
-      "contenttypeid": "12",
-      "title": "배다리 헌책방 골목",
-      "addr1": "인천광역시 제물포구 금곡로 3",
-      "mapx": 126.636115849,
-      "mapy": 37.4727327833,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "125",
-      "lclsSystm1": "EX",
-      "lclsSystm2": "EX06",
-      "lclsSystm3": "EX061000",
-      "modifiedtime": "20261111084802"
-    },
-    {
       "contentid": "2612802",
       "contenttypeid": "12",
       "title": "강화루지(강화씨사이드리조트)",
@@ -2198,20 +2324,6 @@
       "lclsSystm1": "VE",
       "lclsSystm2": "VE03",
       "lclsSystm3": "VE030100",
-      "modifiedtime": "20261111084802"
-    },
-    {
-      "contentid": "2767575",
-      "contenttypeid": "12",
-      "title": "논현포대근린공원",
-      "addr1": "인천광역시 남동구 논현동 648-1",
-      "mapx": 126.7061816426,
-      "mapy": 37.4035301451,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "200",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE03",
-      "lclsSystm3": "VE030400",
       "modifiedtime": "20261111084802"
     },
     {
@@ -3531,20 +3643,6 @@
       "modifiedtime": "20261026112819"
     },
     {
-      "contentid": "1617815",
-      "contenttypeid": "12",
-      "title": "대한민국 수준원점",
-      "addr1": "인천광역시 미추홀구 인하로 100",
-      "mapx": 126.6514677257,
-      "mapy": 37.4513384424,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "177",
-      "lclsSystm1": "HS",
-      "lclsSystm2": "HS01",
-      "lclsSystm3": "HS011200",
-      "modifiedtime": "20261022152954"
-    },
-    {
       "contentid": "944786",
       "contenttypeid": "12",
       "title": "인천내동성공회성당",
@@ -4245,20 +4343,6 @@
       "modifiedtime": "20260714085733"
     },
     {
-      "contentid": "129253",
-      "contenttypeid": "12",
-      "title": "실미도자연발생유원지",
-      "addr1": "인천광역시 영종구 무의동 768-5",
-      "mapx": 126.4034,
-      "mapy": 37.4035,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "155",
-      "lclsSystm1": "NA",
-      "lclsSystm2": "NA02",
-      "lclsSystm3": "NA020900",
-      "modifiedtime": "20260708081930"
-    },
-    {
       "contentid": "129255",
       "contenttypeid": "12",
       "title": "선녀바위해변",
@@ -4735,20 +4819,6 @@
       "modifiedtime": "20260630212627"
     },
     {
-      "contentid": "3393766",
-      "contenttypeid": "12",
-      "title": "소래해넘이전망대",
-      "addr1": "인천광역시 남동구 아암대로 1454 (논현동)",
-      "mapx": 126.72697976710744,
-      "mapy": 37.38725247125091,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "200",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE01",
-      "lclsSystm3": "VE010200",
-      "modifiedtime": "20260630212627"
-    },
-    {
       "contentid": "126798",
       "contenttypeid": "12",
       "title": "용유도",
@@ -4825,20 +4895,6 @@
       "addr1": "인천광역시 제물포구 자유공원남로 25",
       "mapx": 126.622500461047,
       "mapy": 37.4745600965158,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "125",
-      "lclsSystm1": "HS",
-      "lclsSystm2": "HS01",
-      "lclsSystm3": "HS011100",
-      "modifiedtime": "20260630184428"
-    },
-    {
-      "contentid": "945420",
-      "contenttypeid": "12",
-      "title": "구 일본우선주식회사 인천지점",
-      "addr1": "인천광역시 제물포구 제물량로218번길 3 (해안동1가)",
-      "mapx": 126.6204590814,
-      "mapy": 37.4726449029,
       "lDongRegnCd": "28",
       "lDongSignguCd": "125",
       "lclsSystm1": "HS",
@@ -5911,20 +5967,6 @@
       "modifiedtime": "20260312170501"
     },
     {
-      "contentid": "125566",
-      "contenttypeid": "12",
-      "title": "강화 홍릉",
-      "addr1": "인천광역시 강화군 강화읍 국화리",
-      "mapx": 126.439294227799,
-      "mapy": 37.7425102242919,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "710",
-      "lclsSystm1": "HS",
-      "lclsSystm2": "HS01",
-      "lclsSystm3": "HS010800",
-      "modifiedtime": "20260312165531"
-    },
-    {
       "contentid": "2768083",
       "contenttypeid": "12",
       "title": "목섬",
@@ -6345,6 +6387,20 @@
       "modifiedtime": "20250722183423"
     },
     {
+      "contentid": "130719",
+      "contenttypeid": "14",
+      "title": "재미난 박물관",
+      "addr1": "인천광역시 제물포구 신포로23번길 83 (중앙동1가)",
+      "mapx": 126.6208620833,
+      "mapy": 37.4731131742,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "125",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE07",
+      "lclsSystm3": "VE070100",
+      "modifiedtime": "20261124133705"
+    },
+    {
       "contentid": "1615946",
       "contenttypeid": "14",
       "title": "전원미술관",
@@ -6356,7 +6412,49 @@
       "lclsSystm1": "VE",
       "lclsSystm2": "VE07",
       "lclsSystm3": "VE070600",
-      "modifiedtime": "20261118101415"
+      "modifiedtime": "20261124132620"
+    },
+    {
+      "contentid": "2601710",
+      "contenttypeid": "14",
+      "title": "인천개항박물관",
+      "addr1": "인천광역시 제물포구 신포로23번길 89",
+      "mapx": 126.6184897013,
+      "mapy": 37.4760042937,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "125",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE07",
+      "lclsSystm3": "VE070100",
+      "modifiedtime": "20261124132016"
+    },
+    {
+      "contentid": "2779442",
+      "contenttypeid": "14",
+      "title": "인천개항장 근대건축전시관",
+      "addr1": "인천광역시 제물포구 신포로23번길 77",
+      "mapx": 126.6211978573,
+      "mapy": 37.4728852777,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "125",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE07",
+      "lclsSystm3": "VE070300",
+      "modifiedtime": "20261124130900"
+    },
+    {
+      "contentid": "2932047",
+      "contenttypeid": "14",
+      "title": "아트센터인천",
+      "addr1": "인천광역시 연수구 아트센터대로 222 (송도동)",
+      "mapx": 126.6267832672,
+      "mapy": 37.3939816113,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "185",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE06",
+      "lclsSystm3": "VE060100",
+      "modifiedtime": "20261124114545"
     },
     {
       "contentid": "2664757",
@@ -6399,20 +6497,6 @@
       "lclsSystm2": "VE12",
       "lclsSystm3": "VE120100",
       "modifiedtime": "20261116095756"
-    },
-    {
-      "contentid": "2932047",
-      "contenttypeid": "14",
-      "title": "아트센터인천",
-      "addr1": "인천광역시 연수구 아트센터대로 222 (송도동)",
-      "mapx": 126.6267832672,
-      "mapy": 37.3939816113,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "185",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE06",
-      "lclsSystm3": "VE060100",
-      "modifiedtime": "20261113092628"
     },
     {
       "contentid": "852304",
@@ -7451,20 +7535,6 @@
       "modifiedtime": "20260915170509"
     },
     {
-      "contentid": "2601710",
-      "contenttypeid": "14",
-      "title": "인천개항박물관",
-      "addr1": "인천광역시 제물포구 신포로23번길 89",
-      "mapx": 126.6184897013,
-      "mapy": 37.4760042937,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "125",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE07",
-      "lclsSystm3": "VE070100",
-      "modifiedtime": "20260827154955"
-    },
-    {
       "contentid": "3495764",
       "contenttypeid": "14",
       "title": "하이커 스테이션",
@@ -7633,20 +7703,6 @@
       "modifiedtime": "20260702095827"
     },
     {
-      "contentid": "2779442",
-      "contenttypeid": "14",
-      "title": "인천개항장 근대건축전시관",
-      "addr1": "인천광역시 제물포구 신포로23번길 77",
-      "mapx": 126.6211978573,
-      "mapy": 37.4728852777,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "125",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE07",
-      "lclsSystm3": "VE070300",
-      "modifiedtime": "20260630215515"
-    },
-    {
       "contentid": "3447437",
       "contenttypeid": "14",
       "title": "국립인천해양박물관",
@@ -7659,20 +7715,6 @@
       "lclsSystm2": "VE07",
       "lclsSystm3": "VE070100",
       "modifiedtime": "20260630212627"
-    },
-    {
-      "contentid": "130719",
-      "contenttypeid": "14",
-      "title": "재미난 박물관",
-      "addr1": "인천광역시 제물포구 신포로23번길 83 (중앙동1가)",
-      "mapx": 126.620862083279,
-      "mapy": 37.4731131742438,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "125",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE07",
-      "lclsSystm3": "VE070100",
-      "modifiedtime": "20260630184428"
     },
     {
       "contentid": "130786",
@@ -7869,6 +7911,34 @@
       "lclsSystm2": "VE07",
       "lclsSystm3": "VE070200",
       "modifiedtime": "20241223100340"
+    },
+    {
+      "contentid": "2730787",
+      "contenttypeid": "28",
+      "title": "오크힐 글램핑",
+      "addr1": "인천광역시 강화군 화도면 해안남로1998번길 8-28",
+      "mapx": 126.410576492,
+      "mapy": 37.6042414409,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "710",
+      "lclsSystm1": "AC",
+      "lclsSystm2": "AC05",
+      "lclsSystm3": "AC050400",
+      "modifiedtime": "20261125110302"
+    },
+    {
+      "contentid": "2781467",
+      "contenttypeid": "28",
+      "title": "베어즈베스트청라GC",
+      "addr1": "인천광역시 서해구 청라대로316번길 45 (청라동)",
+      "mapx": 126.6359320815,
+      "mapy": 37.5486237007,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "275",
+      "lclsSystm1": "LS",
+      "lclsSystm2": "LS01",
+      "lclsSystm3": "LS010400",
+      "modifiedtime": "20261124103540"
     },
     {
       "contentid": "1615657",
@@ -9201,20 +9271,6 @@
       "modifiedtime": "20260630184428"
     },
     {
-      "contentid": "2781467",
-      "contenttypeid": "28",
-      "title": "베어즈베스트청라GC",
-      "addr1": "인천광역시 서해구 청라대로316번길 45 (청라동)",
-      "mapx": 126.6359444422,
-      "mapy": 37.5486780015,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "275",
-      "lclsSystm1": "LS",
-      "lclsSystm2": "LS01",
-      "lclsSystm3": "LS010400",
-      "modifiedtime": "20260630184428"
-    },
-    {
       "contentid": "2781611",
       "contenttypeid": "28",
       "title": "인천그랜드CC",
@@ -9675,20 +9731,6 @@
       "lclsSystm2": "AC05",
       "lclsSystm3": "AC050100",
       "modifiedtime": "20251105110837"
-    },
-    {
-      "contentid": "2730787",
-      "contenttypeid": "28",
-      "title": "오크힐글램핑",
-      "addr1": "인천광역시 강화군 화도면 해안남로1998번길 8-28",
-      "mapx": 126.410588504,
-      "mapy": 37.6042953393,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "710",
-      "lclsSystm1": "AC",
-      "lclsSystm2": "AC05",
-      "lclsSystm3": "AC050400",
-      "modifiedtime": "20251105104721"
     },
     {
       "contentid": "2730013",
@@ -10265,6 +10307,20 @@
       "modifiedtime": "20260121111821"
     },
     {
+      "contentid": "132374",
+      "contenttypeid": "38",
+      "title": "인천 동부시장",
+      "addr1": "인천광역시 제물포구 샛골로 164-5 (송림동)",
+      "mapx": 126.6452480639,
+      "mapy": 37.4769980849,
+      "lDongRegnCd": "28",
+      "lDongSignguCd": "125",
+      "lclsSystm1": "SH",
+      "lclsSystm2": "SH06",
+      "lclsSystm3": "SH060200",
+      "modifiedtime": "20261124171000"
+    },
+    {
       "contentid": "2492108",
       "contenttypeid": "38",
       "title": "교동도 대룡시장",
@@ -10299,20 +10355,6 @@
       "addr1": "인천광역시 제물포구 중앙로 68",
       "mapx": 126.6360769749,
       "mapy": 37.4723411637,
-      "lDongRegnCd": "28",
-      "lDongSignguCd": "125",
-      "lclsSystm1": "SH",
-      "lclsSystm2": "SH06",
-      "lclsSystm3": "SH060200",
-      "modifiedtime": "20261111084802"
-    },
-    {
-      "contentid": "132374",
-      "contenttypeid": "38",
-      "title": "인천 동부시장",
-      "addr1": "인천광역시 제물포구 샛골로 164-5 (송림동)",
-      "mapx": 126.6452480639,
-      "mapy": 37.4769980849,
       "lDongRegnCd": "28",
       "lDongSignguCd": "125",
       "lclsSystm1": "SH",

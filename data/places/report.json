@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-23",
+  "generatedAt": "2026-11-30",
   "attractions": 4315,
   "matched": {
-    "exact": 3360,
-    "normalized": 254,
+    "exact": 3355,
+    "normalized": 256,
     "partial": 127,
-    "total": 3741,
-    "ambiguous": 1,
-    "duplicates": 19
+    "total": 3738,
+    "ambiguous": 2,
+    "duplicates": 18
   },
-  "matchRate": 0.867,
+  "matchRate": 0.866,
   "unmatched": {
-    "count": 574,
+    "count": 577,
     "list": [
       {
         "signguCd": "11110",
@@ -1411,6 +1411,11 @@
       {
         "signguCd": "41550",
         "signguNm": "안성시",
+        "tAtsNm": "안성허브마을"
+      },
+      {
+        "signguCd": "41550",
+        "signguNm": "안성시",
         "tAtsNm": "칠곡저수지"
       },
       {
@@ -1757,6 +1762,11 @@
         "signguCd": "41830",
         "signguNm": "양평군",
         "tAtsNm": "두메향기"
+      },
+      {
+        "signguCd": "41830",
+        "signguNm": "양평군",
+        "tAtsNm": "몽양여운형기념관"
       },
       {
         "signguCd": "41830",
@@ -2491,6 +2501,11 @@
       {
         "signguCd": "51230",
         "signguNm": "삼척시",
+        "tAtsNm": "하이원추추파크"
+      },
+      {
+        "signguCd": "51230",
+        "signguNm": "삼척시",
         "tAtsNm": "한재밑해변"
       },
       {
@@ -2901,11 +2916,11 @@
     "장호비치캠핑장(AC05)",
     "전곡역(VE11)",
     "진동리 국민여가캠핑장(AC05)",
-    "진천명품 휴미락캠핑장(AC05)",
     "회동솔향캠핑장(AC05)",
     "금은모래캠핑장(AC05)",
     "박사마을 어린이 글램핑장(AC05)",
     "성동힐링센터 휴영월캠프(AC05)",
+    "진천명품휴미락캠핑장(AC05)",
     "팔랑골캠핑장(AC05)",
     "화암약수 야영장(AC05)",
     "인천국제공항(VE11)",
@@ -2917,6 +2932,7 @@
     "방배배수지체육공원(2763871)",
     "호국지장사(서울)(486625)",
     "서울책보고(2606740)",
+    "청일조계지 경계 계단(3076625)",
     "부평 굴포누리 기후변화체험관(3456754)",
     "한국가스공사 가스과학관(2767868)",
     "성령대군묘(920339)",
@@ -2926,7 +2942,6 @@
     "보령목재문화체험장(3453008)",
     "현충사 달빛야행(2865122)",
     "의암수력발전소(2465230)",
-    "마평정수장 홍보관(2465460)",
     "만경대(125793)"
   ],
   "crossSigungu": [
@@ -3584,6 +3599,11 @@
       "tAtsNm": "춘천꿈자람어린이공원",
       "signguNm": "춘천시",
       "title": "춘천꿈자람어린이공원"
+    },
+    {
+      "tAtsNm": "직동 근린공원",
+      "signguNm": "의정부시",
+      "title": "직동근린공원"
     }
   ],
   "stale": [
@@ -3643,6 +3663,11 @@
       "staleSince": "2026-11-16"
     },
     {
+      "placeId": "kto-1624617",
+      "name": "안성허브마을",
+      "staleSince": "2026-11-30"
+    },
+    {
       "placeId": "kto-1626554",
       "name": "은진향교 대성전",
       "staleSince": "2026-10-19"
@@ -3661,6 +3686,11 @@
       "placeId": "kto-1957487",
       "name": "동두천 관광특구",
       "staleSince": "2026-11-09"
+    },
+    {
+      "placeId": "kto-1965276",
+      "name": "하이원추추파크",
+      "staleSince": "2026-11-30"
     },
     {
       "placeId": "kto-2432831",
@@ -3731,6 +3761,11 @@
       "placeId": "kto-2757155",
       "name": "법룡사",
       "staleSince": "2026-10-19"
+    },
+    {
+      "placeId": "kto-2758036",
+      "name": "몽양여운형기념관",
+      "staleSince": "2026-11-30"
     },
     {
       "placeId": "kto-2760249",
@@ -3814,12 +3849,12 @@
     }
   ],
   "places": {
-    "total": 3743,
-    "visible": 3698,
-    "hidden": 45,
+    "total": 3744,
+    "visible": 3696,
+    "hidden": 48,
     "byProvince": {
       "11": 563,
-      "28": 257,
+      "28": 258,
       "30": 99,
       "36": 31,
       "41": 1064,
@@ -3830,7 +3865,7 @@
     "byCategory": {
       "nature_park": 1189,
       "street_market": 390,
-      "theme_park": 361,
+      "theme_park": 362,
       "exhibition": 460,
       "heritage": 1052,
       "walking_trail": 256,
@@ -3843,16 +3878,19 @@
     "adminDong": 0,
     "operation": 0
   },
-  "keywordChanged": [],
+  "keywordChanged": [
+    "kto-2736428",
+    "kto-304797"
+  ],
   "shrinkBlocked": false,
   "warnings": [],
-  "operationFilled": 3725,
+  "operationFilled": 3726,
   "tour": {
     "sigungu": 147,
     "sigunguFailed": false,
     "provincesOk": 8,
     "provincesFailed": 0,
     "provincesKept": 0,
-    "candidates": 10924
+    "candidates": 10926
   }
 }

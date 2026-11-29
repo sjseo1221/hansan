@@ -1,7 +1,91 @@
 {
-  "fetchedAt": "2026-11-23T04:51:03.611+09:00",
+  "fetchedAt": "2026-11-30T04:51:14.328+09:00",
   "source": "TourAPI areaBasedList2",
   "candidates": [
+    {
+      "contentid": "125994",
+      "contenttypeid": "12",
+      "title": "대전엑스포과학공원",
+      "addr1": "대전광역시 유성구 대덕대로 480 (도룡동)",
+      "mapx": 127.3802532459,
+      "mapy": 36.3759480684,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "200",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE03",
+      "lclsSystm3": "VE030100",
+      "modifiedtime": "20261124171000"
+    },
+    {
+      "contentid": "2738026",
+      "contenttypeid": "12",
+      "title": "엑스포다리",
+      "addr1": "대전광역시 유성구 도룡동",
+      "mapx": 127.3879985726,
+      "mapy": 36.3726988141,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "200",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE01",
+      "lclsSystm3": "VE010300",
+      "modifiedtime": "20261124171000"
+    },
+    {
+      "contentid": "2758666",
+      "contenttypeid": "12",
+      "title": "보라매공원(대전)",
+      "addr1": "대전광역시 서구 둔산북로90번길 60 (둔산동)",
+      "mapx": 127.3841114607,
+      "mapy": 36.3533198184,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "170",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE03",
+      "lclsSystm3": "VE030100",
+      "modifiedtime": "20261124171000"
+    },
+    {
+      "contentid": "2779504",
+      "contenttypeid": "12",
+      "title": "한빛탑",
+      "addr1": "대전광역시 유성구 대덕대로 480",
+      "mapx": 127.3882,
+      "mapy": 36.3766,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "200",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE01",
+      "lclsSystm3": "VE010200",
+      "modifiedtime": "20261124171000"
+    },
+    {
+      "contentid": "2930677",
+      "contenttypeid": "12",
+      "title": "대전반려동물공원",
+      "addr1": "대전광역시 유성구 금고길 7",
+      "mapx": 127.3844604115,
+      "mapy": 36.4597299541,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "200",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE02",
+      "lclsSystm3": "VE020100",
+      "modifiedtime": "20261124171000"
+    },
+    {
+      "contentid": "3051657",
+      "contenttypeid": "12",
+      "title": "명상정원",
+      "addr1": "대전광역시 동구 추동",
+      "mapx": 127.486,
+      "mapy": 36.3795,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "110",
+      "lclsSystm1": "NA",
+      "lclsSystm2": "NA04",
+      "lclsSystm3": "NA040700",
+      "modifiedtime": "20261124171000"
+    },
     {
       "contentid": "4160692",
       "contenttypeid": "12",
@@ -85,20 +169,6 @@
       "lclsSystm2": "HS01",
       "lclsSystm3": "HS010500",
       "modifiedtime": "20261111084803"
-    },
-    {
-      "contentid": "125994",
-      "contenttypeid": "12",
-      "title": "대전엑스포과학공원",
-      "addr1": "대전광역시 유성구 대덕대로 480 (도룡동)",
-      "mapx": 127.3802532459,
-      "mapy": 36.3759480684,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "200",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE03",
-      "lclsSystm3": "VE030100",
-      "modifiedtime": "20261111084802"
     },
     {
       "contentid": "126003",
@@ -479,20 +549,6 @@
       "modifiedtime": "20261111084802"
     },
     {
-      "contentid": "2738026",
-      "contenttypeid": "12",
-      "title": "엑스포다리",
-      "addr1": "대전광역시 유성구 도룡동",
-      "mapx": 127.3879985726,
-      "mapy": 36.3726988141,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "200",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE01",
-      "lclsSystm3": "VE010300",
-      "modifiedtime": "20261111084802"
-    },
-    {
       "contentid": "2738037",
       "contenttypeid": "12",
       "title": "대전엑스포시민광장",
@@ -504,20 +560,6 @@
       "lclsSystm1": "VE",
       "lclsSystm2": "VE03",
       "lclsSystm3": "VE030500",
-      "modifiedtime": "20261111084802"
-    },
-    {
-      "contentid": "2758666",
-      "contenttypeid": "12",
-      "title": "보라매공원(대전)",
-      "addr1": "대전광역시 서구 둔산북로90번길 60 (둔산동)",
-      "mapx": 127.3841114607,
-      "mapy": 36.3533198184,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "170",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE03",
-      "lclsSystm3": "VE030100",
       "modifiedtime": "20261111084802"
     },
     {
@@ -605,20 +647,6 @@
       "modifiedtime": "20261111084802"
     },
     {
-      "contentid": "2779504",
-      "contenttypeid": "12",
-      "title": "한빛탑",
-      "addr1": "대전광역시 유성구 대덕대로 480",
-      "mapx": 127.3882,
-      "mapy": 36.3766,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "200",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE01",
-      "lclsSystm3": "VE010200",
-      "modifiedtime": "20261111084802"
-    },
-    {
       "contentid": "2789662",
       "contenttypeid": "12",
       "title": "동화울수변공원",
@@ -672,34 +700,6 @@
       "lclsSystm1": "VE",
       "lclsSystm2": "VE03",
       "lclsSystm3": "VE030400",
-      "modifiedtime": "20261111084802"
-    },
-    {
-      "contentid": "2930677",
-      "contenttypeid": "12",
-      "title": "대전반려동물공원",
-      "addr1": "대전광역시 유성구 금고길 7",
-      "mapx": 127.3844604115,
-      "mapy": 36.4597299541,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "200",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE02",
-      "lclsSystm3": "VE020100",
-      "modifiedtime": "20261111084802"
-    },
-    {
-      "contentid": "3051657",
-      "contenttypeid": "12",
-      "title": "명상정원",
-      "addr1": "대전광역시 동구 추동",
-      "mapx": 127.486,
-      "mapy": 36.3795,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "110",
-      "lclsSystm1": "NA",
-      "lclsSystm2": "NA04",
-      "lclsSystm3": "NA040700",
       "modifiedtime": "20261111084802"
     },
     {
@@ -1851,6 +1851,34 @@
       "modifiedtime": "20251117160330"
     },
     {
+      "contentid": "130803",
+      "contenttypeid": "14",
+      "title": "대전학생교육문화원",
+      "addr1": "대전광역시 중구 동서대로 1360",
+      "mapx": 127.4102365201,
+      "mapy": 36.3293127577,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "140",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE09",
+      "lclsSystm3": "VE090300",
+      "modifiedtime": "20261124171000"
+    },
+    {
+      "contentid": "130804",
+      "contenttypeid": "14",
+      "title": "유성도서관",
+      "addr1": "대전광역시 유성구 대덕대로 507-38",
+      "mapx": 127.3758940214,
+      "mapy": 36.378364583,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "200",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE09",
+      "lclsSystm3": "VE090300",
+      "modifiedtime": "20261124171000"
+    },
+    {
       "contentid": "590097",
       "contenttypeid": "14",
       "title": "이응노 미술관",
@@ -2139,34 +2167,6 @@
       "mapy": 36.3016662541,
       "lDongRegnCd": "30",
       "lDongSignguCd": "170",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE09",
-      "lclsSystm3": "VE090300",
-      "modifiedtime": "20261111084802"
-    },
-    {
-      "contentid": "130803",
-      "contenttypeid": "14",
-      "title": "대전학생교육문화원",
-      "addr1": "대전광역시 중구 동서대로 1360",
-      "mapx": 127.4102365201,
-      "mapy": 36.3293127577,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "140",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE09",
-      "lclsSystm3": "VE090300",
-      "modifiedtime": "20261111084802"
-    },
-    {
-      "contentid": "130804",
-      "contenttypeid": "14",
-      "title": "유성도서관",
-      "addr1": "대전광역시 유성구 대덕대로 507-38",
-      "mapx": 127.3758940214,
-      "mapy": 36.378364583,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "200",
       "lclsSystm1": "VE",
       "lclsSystm2": "VE09",
       "lclsSystm3": "VE090300",
@@ -2593,18 +2593,18 @@
       "modifiedtime": "20250714113701"
     },
     {
-      "contentid": "2727459",
+      "contentid": "1907688",
       "contenttypeid": "28",
-      "title": "산디마을오토캠핑장",
-      "addr1": "대전광역시 대덕구 산디로 190 (장동)",
-      "mapx": 127.4385343909,
-      "mapy": 36.396970184,
+      "title": "대청호오백리길",
+      "addr1": "대전광역시 동구 천개동로 34",
+      "mapx": 127.4719405026,
+      "mapy": 36.3738585149,
       "lDongRegnCd": "30",
-      "lDongSignguCd": "230",
-      "lclsSystm1": "AC",
-      "lclsSystm2": "AC05",
-      "lclsSystm3": "AC050100",
-      "modifiedtime": "20261119151301"
+      "lDongSignguCd": "110",
+      "lclsSystm1": "LS",
+      "lclsSystm2": "LS01",
+      "lclsSystm3": "LS011900",
+      "modifiedtime": "20261124171000"
     },
     {
       "contentid": "3377139",
@@ -2618,7 +2618,21 @@
       "lclsSystm1": "VE",
       "lclsSystm2": "VE10",
       "lclsSystm3": "VE100100",
-      "modifiedtime": "20261111084803"
+      "modifiedtime": "20261124171000"
+    },
+    {
+      "contentid": "2727459",
+      "contenttypeid": "28",
+      "title": "산디마을오토캠핑장",
+      "addr1": "대전광역시 대덕구 산디로 190 (장동)",
+      "mapx": 127.4385343909,
+      "mapy": 36.396970184,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "230",
+      "lclsSystm1": "AC",
+      "lclsSystm2": "AC05",
+      "lclsSystm3": "AC050100",
+      "modifiedtime": "20261119151301"
     },
     {
       "contentid": "131149",
@@ -2829,20 +2843,6 @@
       "lclsSystm2": "VE10",
       "lclsSystm3": "VE100200",
       "modifiedtime": "20260406094239"
-    },
-    {
-      "contentid": "1907688",
-      "contenttypeid": "28",
-      "title": "대청호오백리길",
-      "addr1": "대전광역시 동구 천개동로 34",
-      "mapx": 127.471940502591,
-      "mapy": 36.3738585149176,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "110",
-      "lclsSystm1": "LS",
-      "lclsSystm2": "LS01",
-      "lclsSystm3": "LS011900",
-      "modifiedtime": "20260313163820"
     },
     {
       "contentid": "3008960",
@@ -3165,20 +3165,6 @@
       "lclsSystm2": "EV01",
       "lclsSystm3": "EV010100",
       "modifiedtime": "20260416102518"
-    },
-    {
-      "contentid": "2915307",
-      "contenttypeid": "15",
-      "title": "2025 유성온천 크리스마스 축제",
-      "addr1": "대전광역시 유성구 어은로 27 (봉명동)",
-      "mapx": 127.3577063021,
-      "mapy": 36.3607306283,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "200",
-      "lclsSystm1": "EV",
-      "lclsSystm2": "EV03",
-      "lclsSystm3": "EV030400",
-      "modifiedtime": "20251126095212"
     },
     {
       "contentid": "132259",

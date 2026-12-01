@@ -289,3 +289,16 @@
 {"at":"2026-12-01T05:41:14.216+09:00","source":"tour_hub","signguCd":"51810","code":"EMPTY","message":"빈 응답"}
 {"at":"2026-12-01T05:41:14.216+09:00","source":"tour_hub","signguCd":"51820","code":"EMPTY","message":"빈 응답"}
 {"at":"2026-12-01T05:41:14.216+09:00","source":"tour_hub","signguCd":"51830","code":"EMPTY","message":"빈 응답"}
+{"at":"2026-12-01T18:17:59.496+09:00","source":"seoul_citydata","areaCd":"POI002","code":"UNPARSEABLE","message":""}
+{"at":"2026-12-01T18:17:59.496+09:00","source":"seoul_citydata","areaCd":"POI001","code":"UNPARSEABLE","message":""}
+{"at":"2026-12-01T18:17:59.496+09:00","source":"seoul_citydata","areaCd":"POI004","code":"UNPARSEABLE","message":""}
+{"at":"2026-12-01T18:17:59.496+09:00","source":"seoul_citydata","areaCd":"POI003","code":"UNPARSEABLE","message":""}
+{"at":"2026-12-01T18:17:59.496+09:00","source":"seoul_citydata","areaCd":"POI006","code":"UNPARSEABLE","message":""}
+{"at":"2026-12-01T18:17:59.496+09:00","source":"seoul_citydata","areaCd":"POI007","code":"UNPARSEABLE","message":""}
+{"at":"2026-12-01T18:17:59.496+09:00","source":"seoul_citydata","areaCd":"POI008","code":"UNPARSEABLE","message":""}
+{"at":"2026-12-01T18:17:59.496+09:00","source":"seoul_citydata","areaCd":"POI005","code":"UNPARSEABLE","message":""}
+{"at":"2026-12-01T18:17:59.496+09:00","source":"seoul_citydata","areaCd":"POI010","code":"UNPARSEABLE","message":""}
+{"at":"2026-12-01T18:17:59.496+09:00","source":"seoul_citydata","areaCd":"POI009","code":"UNPARSEABLE","message":""}
+{"at":"2026-12-01T18:17:59.496+09:00","source":"seoul_citydata","areaCd":"POI011","code":"UNPARSEABLE","message":""}
+{"at":"2026-12-01T18:17:59.496+09:00","source":"seoul_citydata","areaCd":"POI012","code":"UNPARSEABLE","message":""}
+{"at":"2026-12-01T18:17:59.496+09:00","source":"seoul_citydata","areaCd":"POI013","code":"UNPARSEABLE","message":""}

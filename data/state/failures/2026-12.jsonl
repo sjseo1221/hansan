@@ -511,3 +511,5 @@
 {"at":"2026-12-02T05:40:48.807+09:00","source":"tour_hub","signguCd":"51830","code":"EMPTY","message":"빈 응답"}
 {"at":"2026-12-02T06:18:05.144+09:00","source":"seoul_citydata","areaCd":"POI007","code":"INFO-000","message":"정상 처리되었습니다."}
 {"at":"2026-12-02T06:18:05.144+09:00","source":"seoul_citydata","areaCd":"POI008","code":"INFO-000","message":"정상 처리되었습니다."}
+{"at":"2026-12-02T10:18:05.327+09:00","source":"seoul_citydata","areaCd":"POI005","code":"INFO-000","message":"정상 처리되었습니다."}
+{"at":"2026-12-02T10:18:05.327+09:00","source":"seoul_citydata","areaCd":"POI006","code":"INFO-000","message":"정상 처리되었습니다."}

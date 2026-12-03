@@ -1,7 +1,7 @@
 {
-  "calls": 10082,
-  "inputTokens": 12885026,
+  "calls": 11588,
+  "inputTokens": 14585869,
   "cachedTokens": 5528,
-  "outputTokens": 545384,
-  "costUsd": 1.560697079999999
+  "outputTokens": 636323,
+  "costUsd": 1.7762508799999994
 }

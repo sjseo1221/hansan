@@ -5,15 +5,15 @@
     "calls": 2,
     "inputTokens": 1190,
     "cachedTokens": 0,
-    "outputTokens": 75,
+    "outputTokens": 78,
     "costUsd": 0.0002
   },
   "month": {
-    "calls": 10084,
-    "inputTokens": 12886216,
+    "calls": 11590,
+    "inputTokens": 14587059,
     "cachedTokens": 5528,
-    "outputTokens": 545459,
-    "costUsd": 1.5609
+    "outputTokens": 636401,
+    "costUsd": 1.7764
   },
   "reasons": {
     "needed": 0,

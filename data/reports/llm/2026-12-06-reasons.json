@@ -1,0 +1,44 @@
+{
+  "asOf": "2026-12-06",
+  "model": "gpt-6-luna",
+  "run": {
+    "calls": 1504,
+    "inputTokens": 1698850,
+    "cachedTokens": 0,
+    "outputTokens": 89011,
+    "costUsd": 0.2144
+  },
+  "month": {
+    "calls": 17630,
+    "inputTokens": 21430789,
+    "cachedTokens": 5528,
+    "outputTokens": 970118,
+    "costUsd": 2.6276
+  },
+  "reasons": {
+    "needed": 10055,
+    "reused": 1583,
+    "generated": 1504,
+    "invalid": 0,
+    "failed": 0,
+    "skippedBudget": 6968
+  },
+  "reviews": {
+    "needed": 0,
+    "reused": 0,
+    "fewPosts": 0,
+    "judged": 0,
+    "failed": 0,
+    "skipped": 0
+  },
+  "known": {
+    "needed": 0,
+    "reused": 0,
+    "noOverview": 0,
+    "generated": 0,
+    "empty": 0,
+    "failed": 0,
+    "skippedBudget": 0
+  },
+  "failures": {}
+}

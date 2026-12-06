@@ -1,0 +1,151 @@
+{
+  "week": "2026-W49",
+  "days": [
+    "2026-11-30",
+    "2026-12-06"
+  ],
+  "accuracy": {
+    "recommendedHigh": 2297,
+    "evaluable": 36,
+    "excluded": 2261,
+    "quiet": 27,
+    "rate": 75
+  },
+  "types": {
+    "moderate_hotspot": 840,
+    "famous_spot": 1656,
+    "hidden_classic": 390,
+    "timing_game": 2103,
+    "early_hotspot": 69,
+    "time_slot": 32
+  },
+  "recLogDays": 7,
+  "failures": {
+    "seoul_citydata INFO-000": 12,
+    "naver_trend EMPTY": 778,
+    "tour_hub EMPTY": 802,
+    "seoul_citydata TimeoutError": 75,
+    "seoul_citydata TypeError": 3,
+    "cnctr EMPTY": 2,
+    "seoul_citydata UNPARSEABLE": 13,
+    "seoul_citydata ERROR-500": 2,
+    "seoul_events SyntaxError": 3,
+    "tour_operation EMPTY": 2
+  },
+  "usage": [
+    {
+      "service": "tour",
+      "per": "day",
+      "used": 609,
+      "limit": 1000,
+      "pct": 60.9,
+      "warn": false,
+      "note": "TourAPI KorService2 개발계정 — 기능 합산으로 보임"
+    },
+    {
+      "service": "cnctr",
+      "per": "day",
+      "used": 150,
+      "limit": 1000,
+      "pct": 15,
+      "warn": false
+    },
+    {
+      "service": "datalab",
+      "per": "day",
+      "used": 1,
+      "limit": 1000,
+      "pct": 0.1,
+      "warn": false
+    },
+    {
+      "service": "kma",
+      "per": "day",
+      "used": 135,
+      "limit": 10000,
+      "pct": 1.4,
+      "warn": false
+    },
+    {
+      "service": "kasi",
+      "per": "day",
+      "used": 3,
+      "limit": 10000,
+      "pct": 0,
+      "warn": false
+    },
+    {
+      "service": "tour_hub",
+      "per": "day",
+      "used": 133,
+      "limit": 1000,
+      "pct": 13.3,
+      "warn": false,
+      "note": "관광공사 기초지자체 중심 관광지 개발계정"
+    },
+    {
+      "service": "seoul_citydata",
+      "per": "day",
+      "used": 2936,
+      "limit": 3000,
+      "pct": 97.9,
+      "warn": true,
+      "note": "미등록 키 한도 미확인 — 우리 상한을 한도로 본다"
+    },
+    {
+      "service": "naver_search",
+      "per": "day",
+      "used": 1522,
+      "limit": 25000,
+      "pct": 6.1,
+      "warn": false,
+      "note": "API HUB 정오표 25,000/일(월 775,000 과 상충 — 보수적으로)"
+    },
+    {
+      "service": "naver_trend",
+      "per": "month",
+      "used": 2042,
+      "limit": 50000,
+      "pct": 4.1,
+      "warn": false
+    }
+  ],
+  "openai": {
+    "generationWeekUsd": 1.1413,
+    "generationMonthUsd": 2.6276,
+    "chatMonthUsd": 0,
+    "budgetUsd": 20
+  },
+  "visits": {
+    "visit": 0,
+    "detail": 0,
+    "chat": 0
+  },
+  "actionsMinutes": 401,
+  "coverage": {
+    "places": {
+      "total": 3747,
+      "visible": 3691,
+      "hidden": 2,
+      "stale": 56
+    },
+    "sources": {
+      "cnctrLinked": 3691,
+      "forecastToday": 3691,
+      "forecastStale": 0,
+      "forecastFlat": 23,
+      "trendWeekly": 2292,
+      "trendBackfill": 3633,
+      "blog": 3688,
+      "seoulLinked": 32,
+      "seoulPatterns": 121,
+      "ggLinked": 618,
+      "navRanked": 1810,
+      "ggLinkedDong": 599,
+      "operation": 3686,
+      "operationCautionToday": 393,
+      "closedToday": 569
+    }
+  },
+  "complete": true
+}

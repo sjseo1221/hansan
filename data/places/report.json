@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-07",
   "attractions": 4315,
   "matched": {
-    "exact": 3355,
-    "normalized": 256,
+    "exact": 3351,
+    "normalized": 255,
     "partial": 127,
-    "total": 3738,
-    "ambiguous": 2,
+    "total": 3733,
+    "ambiguous": 4,
     "duplicates": 18
   },
-  "matchRate": 0.866,
+  "matchRate": 0.865,
   "unmatched": {
-    "count": 577,
+    "count": 582,
     "list": [
       {
         "signguCd": "11110",
@@ -132,6 +132,11 @@
         "signguCd": "11170",
         "signguNm": "용산구",
         "tAtsNm": "국립한글박물관"
+      },
+      {
+        "signguCd": "11170",
+        "signguNm": "용산구",
+        "tAtsNm": "남산 야외식물원"
       },
       {
         "signguCd": "11170",
@@ -621,6 +626,11 @@
       {
         "signguCd": "28110",
         "signguNm": "중구",
+        "tAtsNm": "인천중구청(구 인천부 청사)"
+      },
+      {
+        "signguCd": "28110",
+        "signguNm": "중구",
         "tAtsNm": "파라다이스 씨티 씨메르(인천)"
       },
       {
@@ -1076,6 +1086,11 @@
       {
         "signguCd": "41310",
         "signguNm": "구리시",
+        "tAtsNm": "곤충생태관"
+      },
+      {
+        "signguCd": "41310",
+        "signguNm": "구리시",
         "tAtsNm": "구리 명빈묘"
       },
       {
@@ -1476,6 +1491,11 @@
       {
         "signguCd": "41590",
         "signguNm": "화성시",
+        "tAtsNm": "매향리평화역사관"
+      },
+      {
+        "signguCd": "41590",
+        "signguNm": "화성시",
         "tAtsNm": "송교리 횟타운"
       },
       {
@@ -1632,6 +1652,11 @@
         "signguCd": "41650",
         "signguNm": "포천시",
         "tAtsNm": "풍혈산유원지"
+      },
+      {
+        "signguCd": "41650",
+        "signguNm": "포천시",
+        "tAtsNm": "한탄강지질공원센터"
       },
       {
         "signguCd": "41650",
@@ -1802,6 +1827,11 @@
         "signguCd": "41830",
         "signguNm": "양평군",
         "tAtsNm": "오르다온"
+      },
+      {
+        "signguCd": "41830",
+        "signguNm": "양평군",
+        "tAtsNm": "잔아문학박물관"
       },
       {
         "signguCd": "41830",
@@ -2394,11 +2424,6 @@
         "tAtsNm": "동해보양온천컨벤션호텔"
       },
       {
-        "signguCd": "51170",
-        "signguNm": "동해시",
-        "tAtsNm": "만경대"
-      },
-      {
         "signguCd": "51190",
         "signguNm": "태백시",
         "tAtsNm": "매봉산풍력발전단지(바람의 언덕)"
@@ -2927,22 +2952,24 @@
     "연곡해변솔향기캠핑장(AC05)"
   ],
   "excludedByCoord": [
+    "호국지장사(서울)(486625)",
     "대치유수지체육공원(2733970)",
     "성촌공원(2760249)",
     "방배배수지체육공원(2763871)",
-    "호국지장사(서울)(486625)",
     "서울책보고(2606740)",
+    "청리단길(4169796)",
     "청일조계지 경계 계단(3076625)",
     "부평 굴포누리 기후변화체험관(3456754)",
     "한국가스공사 가스과학관(2767868)",
+    "밤일마을 음식문화거리(4086165)",
+    "구리시곤충생태관(129549)",
     "성령대군묘(920339)",
     "시화조력문화관(2463284)",
     "서해수호관(2649844)",
     "오산반려동물테마파크(2930689)",
     "보령목재문화체험장(3453008)",
     "현충사 달빛야행(2865122)",
-    "의암수력발전소(2465230)",
-    "만경대(125793)"
+    "의암수력발전소(2465230)"
   ],
   "crossSigungu": [
     {
@@ -3438,12 +3465,6 @@
       "addr": "인천광역시 제물포구 신포로39번길 74"
     },
     {
-      "tAtsNm": "인천중구청(구 인천부 청사)",
-      "signguNm": "중구",
-      "title": "인천중구청(구 인천부 청사)",
-      "addr": "인천광역시 제물포구 신포로27번길 80"
-    },
-    {
       "tAtsNm": "인천항 제8부두",
       "signguNm": "중구",
       "title": "인천항 제8부두",
@@ -3502,6 +3523,12 @@
       "signguNm": "서구",
       "title": "청라호수공원",
       "addr": "인천광역시 서해구 크리스탈로 59"
+    },
+    {
+      "tAtsNm": "청정조각공원",
+      "signguNm": "인제군",
+      "title": "청정조각공원",
+      "addr": "강원 홍천군 두촌면 장남리 산92-122"
     },
     {
       "tAtsNm": "코스모40",
@@ -3596,6 +3623,16 @@
   ],
   "ambiguousList": [
     {
+      "tAtsNm": "도덕산공원",
+      "signguNm": "광명시",
+      "title": "도덕산공원"
+    },
+    {
+      "tAtsNm": "안터생태공원",
+      "signguNm": "광명시",
+      "title": "안터생태공원"
+    },
+    {
       "tAtsNm": "춘천꿈자람어린이공원",
       "signguNm": "춘천시",
       "title": "춘천꿈자람어린이공원"
@@ -3607,6 +3644,16 @@
     }
   ],
   "stale": [
+    {
+      "placeId": "kto-1179315",
+      "name": "잔아문학박물관",
+      "staleSince": "2026-12-07"
+    },
+    {
+      "placeId": "kto-1223212",
+      "name": "동해 논골담길",
+      "staleSince": "2026-12-07"
+    },
     {
       "placeId": "kto-125613",
       "name": "백덕산(영월)",
@@ -3626,11 +3673,6 @@
       "placeId": "kto-125792",
       "name": "두타산성",
       "staleSince": "2026-10-19"
-    },
-    {
-      "placeId": "kto-125793",
-      "name": "만경대",
-      "staleSince": "2026-10-12"
     },
     {
       "placeId": "kto-127497",
@@ -3661,6 +3703,16 @@
       "placeId": "kto-129182",
       "name": "오색약수골전통장",
       "staleSince": "2026-11-16"
+    },
+    {
+      "placeId": "kto-129549",
+      "name": "곤충생태관",
+      "staleSince": "2026-12-07"
+    },
+    {
+      "placeId": "kto-1603482",
+      "name": "남산 야외식물원",
+      "staleSince": "2026-12-07"
     },
     {
       "placeId": "kto-1624617",
@@ -3718,6 +3770,11 @@
       "staleSince": "2026-11-16"
     },
     {
+      "placeId": "kto-2633913",
+      "name": "한탄강 지질공원센터",
+      "staleSince": "2026-12-07"
+    },
+    {
       "placeId": "kto-2649844",
       "name": "서해수호관",
       "staleSince": "2026-10-12"
@@ -3743,6 +3800,11 @@
       "staleSince": "2026-11-16"
     },
     {
+      "placeId": "kto-2733412",
+      "name": "안터생태공원",
+      "staleSince": "2026-12-07"
+    },
+    {
       "placeId": "kto-2733970",
       "name": "대치유수지체육공원",
       "staleSince": "2026-10-12"
@@ -3751,6 +3813,16 @@
       "placeId": "kto-2734948",
       "name": "기흥레스피아호수공원 반려동물놀이터",
       "staleSince": "2026-10-19"
+    },
+    {
+      "placeId": "kto-2736048",
+      "name": "도덕산공원",
+      "staleSince": "2026-12-07"
+    },
+    {
+      "placeId": "kto-2737295",
+      "name": "매향리평화역사관",
+      "staleSince": "2026-12-07"
     },
     {
       "placeId": "kto-2751261",
@@ -3846,25 +3918,30 @@
       "placeId": "kto-920339",
       "name": "성령대군묘",
       "staleSince": "2026-10-12"
+    },
+    {
+      "placeId": "kto-945513",
+      "name": "인천중구청(구 인천부 청사)",
+      "staleSince": "2026-12-07"
     }
   ],
   "places": {
-    "total": 3744,
-    "visible": 3696,
-    "hidden": 48,
+    "total": 3747,
+    "visible": 3691,
+    "hidden": 56,
     "byProvince": {
       "11": 563,
       "28": 258,
       "30": 99,
       "36": 31,
-      "41": 1064,
+      "41": 1066,
       "43": 402,
       "44": 605,
-      "51": 722
+      "51": 723
     },
     "byCategory": {
-      "nature_park": 1189,
-      "street_market": 390,
+      "nature_park": 1191,
+      "street_market": 391,
       "theme_park": 362,
       "exhibition": 460,
       "heritage": 1052,
@@ -3879,18 +3956,18 @@
     "operation": 0
   },
   "keywordChanged": [
-    "kto-2736428",
-    "kto-304797"
+    "kto-128171",
+    "kto-2821072"
   ],
   "shrinkBlocked": false,
   "warnings": [],
-  "operationFilled": 3726,
+  "operationFilled": 3727,
   "tour": {
     "sigungu": 147,
     "sigunguFailed": false,
     "provincesOk": 8,
     "provincesFailed": 0,
     "provincesKept": 0,
-    "candidates": 10926
+    "candidates": 10968
   }
 }

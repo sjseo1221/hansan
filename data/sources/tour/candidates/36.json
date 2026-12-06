@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T04:51:14.328+09:00",
+  "fetchedAt": "2026-12-07T04:50:37.817+09:00",
   "source": "TourAPI areaBasedList2",
   "candidates": [
     {
@@ -983,6 +983,20 @@
       "modifiedtime": "20250520213645"
     },
     {
+      "contentid": "2758508",
+      "contenttypeid": "28",
+      "title": "세종필드 골프클럽",
+      "addr1": "세종특별자치시 정안세종로 1569 (산울동)",
+      "mapx": 127.2619119949,
+      "mapy": 36.5385858687,
+      "lDongRegnCd": "36",
+      "lDongSignguCd": "110",
+      "lclsSystm1": "LS",
+      "lclsSystm2": "LS01",
+      "lclsSystm3": "LS010400",
+      "modifiedtime": "20261203130112"
+    },
+    {
       "contentid": "2734266",
       "contenttypeid": "28",
       "title": "풍성채 캠핑장",
@@ -1079,20 +1093,6 @@
       "lclsSystm2": "AC05",
       "lclsSystm3": "AC050100",
       "modifiedtime": "20260728092952"
-    },
-    {
-      "contentid": "2758508",
-      "contenttypeid": "28",
-      "title": "세종필드 골프클럽",
-      "addr1": "세종특별자치시 정안세종로 1569",
-      "mapx": 127.2619294946,
-      "mapy": 36.5386335482,
-      "lDongRegnCd": "36",
-      "lDongSignguCd": "110",
-      "lclsSystm1": "LS",
-      "lclsSystm2": "LS01",
-      "lclsSystm3": "LS010400",
-      "modifiedtime": "20251126180317"
     },
     {
       "contentid": "4137577",

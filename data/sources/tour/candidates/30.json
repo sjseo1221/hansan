@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T04:51:14.328+09:00",
+  "fetchedAt": "2026-12-07T04:50:37.817+09:00",
   "source": "TourAPI areaBasedList2",
   "candidates": [
     {
@@ -1809,20 +1809,6 @@
       "modifiedtime": "20260309093631"
     },
     {
-      "contentid": "2931882",
-      "contenttypeid": "12",
-      "title": "대전신세계 아트앤사이언스 (Art&Science)",
-      "addr1": "대전광역시 유성구 엑스포로 1",
-      "mapx": 127.382062964294,
-      "mapy": 36.3751011968149,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "200",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE06",
-      "lclsSystm3": "VE060100",
-      "modifiedtime": "20260224143453"
-    },
-    {
       "contentid": "2554222",
       "contenttypeid": "12",
       "title": "대전MBC",
@@ -1849,6 +1835,20 @@
       "lclsSystm2": "NA04",
       "lclsSystm3": "NA040600",
       "modifiedtime": "20251117160330"
+    },
+    {
+      "contentid": "130258",
+      "contenttypeid": "14",
+      "title": "우송예술회관",
+      "addr1": "대전광역시 동구 동대전로 171",
+      "mapx": 127.4458884312,
+      "mapy": 36.3377846019,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "110",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE06",
+      "lclsSystm3": "VE060100",
+      "modifiedtime": "20261204174644"
     },
     {
       "contentid": "130803",
@@ -2058,20 +2058,6 @@
       "lclsSystm1": "VE",
       "lclsSystm2": "VE09",
       "lclsSystm3": "VE090100",
-      "modifiedtime": "20261111084802"
-    },
-    {
-      "contentid": "130258",
-      "contenttypeid": "14",
-      "title": "우송예술회관",
-      "addr1": "대전광역시 동구 동대전로 171",
-      "mapx": 127.4458884312,
-      "mapy": 36.3377846019,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "110",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE06",
-      "lclsSystm3": "VE060100",
       "modifiedtime": "20261111084802"
     },
     {
@@ -2593,6 +2579,48 @@
       "modifiedtime": "20250714113701"
     },
     {
+      "contentid": "3336500",
+      "contenttypeid": "28",
+      "title": "레이저태그스포츠 오월드점",
+      "addr1": "대전광역시 중구 사정공원로 70 (사정동)",
+      "mapx": 127.3950929253,
+      "mapy": 36.2897419531,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "140",
+      "lclsSystm1": "LS",
+      "lclsSystm2": "LS04",
+      "lclsSystm3": "LS040100",
+      "modifiedtime": "20261204165214"
+    },
+    {
+      "contentid": "3008960",
+      "contenttypeid": "28",
+      "title": "대전 엑스포시민광장 야외스케이트장",
+      "addr1": "대전광역시 서구 둔산대로 169 한밭수목원",
+      "mapx": 127.3879672802,
+      "mapy": 36.365879194,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "170",
+      "lclsSystm1": "LS",
+      "lclsSystm2": "LS01",
+      "lclsSystm3": "LS010900",
+      "modifiedtime": "20261204093829"
+    },
+    {
+      "contentid": "2766990",
+      "contenttypeid": "28",
+      "title": "대전 한화생명 볼파크",
+      "addr1": "대전광역시 중구 대종로 373",
+      "mapx": 127.4315181747,
+      "mapy": 36.3162285992,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "140",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE10",
+      "lclsSystm3": "VE100100",
+      "modifiedtime": "20261203092437"
+    },
+    {
       "contentid": "1907688",
       "contenttypeid": "28",
       "title": "대청호오백리길",
@@ -2845,20 +2873,6 @@
       "modifiedtime": "20260406094239"
     },
     {
-      "contentid": "3008960",
-      "contenttypeid": "28",
-      "title": "대전엑스포시민광장스케이트장",
-      "addr1": "대전광역시 서구 둔산대로 169 한밭수목원",
-      "mapx": 127.38796728018818,
-      "mapy": 36.3658791939538,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "170",
-      "lclsSystm1": "LS",
-      "lclsSystm2": "LS01",
-      "lclsSystm3": "LS010900",
-      "modifiedtime": "20260312090840"
-    },
-    {
       "contentid": "131449",
       "contenttypeid": "28",
       "title": "동구청소년자연수련원",
@@ -2901,32 +2915,18 @@
       "modifiedtime": "20251030154521"
     },
     {
-      "contentid": "3336500",
-      "contenttypeid": "28",
-      "title": "레이저태그스포츠 오월드점",
-      "addr1": "대전광역시 중구 사정공원로 70 (사정동)",
-      "mapx": 127.3951104345,
-      "mapy": 36.2897866276,
+      "contentid": "2915307",
+      "contenttypeid": "15",
+      "title": "유성온천 크리스마스축제",
+      "addr1": "대전광역시 유성구 어은로 27 (봉명동)",
+      "mapx": 127.3576881513,
+      "mapy": 36.3606844978,
       "lDongRegnCd": "30",
-      "lDongSignguCd": "140",
-      "lclsSystm1": "LS",
-      "lclsSystm2": "LS04",
-      "lclsSystm3": "LS040100",
-      "modifiedtime": "20250318215542"
-    },
-    {
-      "contentid": "2766990",
-      "contenttypeid": "28",
-      "title": "대전 한화생명 볼파크",
-      "addr1": "대전광역시 중구 대종로 373",
-      "mapx": 127.4315370174,
-      "mapy": 36.3162759121,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "140",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE10",
-      "lclsSystm3": "VE100100",
-      "modifiedtime": "20250313221337"
+      "lDongSignguCd": "200",
+      "lclsSystm1": "EV",
+      "lclsSystm2": "EV01",
+      "lclsSystm3": "EV010200",
+      "modifiedtime": "20261202142653"
     },
     {
       "contentid": "3420072",

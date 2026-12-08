@@ -41,7 +41,6 @@
     "skippedBudget": 0
   },
   "failures": {
-    "HTTP_429": 9256,
-    "HTTP_503": 7
+    "HTTP_429": 9263
   }
 }

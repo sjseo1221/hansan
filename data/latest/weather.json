@@ -1,1468 +1,1461 @@
 {
-  "updatedAt": "2026-12-09T05:40:45.762+09:00",
+  "updatedAt": "2026-12-10T05:40:45.786+09:00",
   "source": "기상청 단기예보·중기육상예보",
-  "baseDate": "20261209",
+  "baseDate": "20261210",
   "short": {
     "11110": {
       "nx": 60,
       "ny": 127,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
           "tmx": 7
         },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -2,
+          "sky12": "1",
+          "tmx": 6
+        },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11140": {
       "nx": 60,
       "ny": 127,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
           "tmx": 7
         },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -2,
+          "sky12": "1",
+          "tmx": 6
+        },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11170": {
       "nx": 60,
       "ny": 126,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": 0,
+          "popMax": 20,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11200": {
       "nx": 61,
       "ny": 126,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 4,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 1,
+          "tmn": 0,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 1,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11215": {
       "nx": 62,
       "ny": 126,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 4,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 1,
+          "tmn": 0,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 1,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11230": {
       "nx": 61,
       "ny": 127,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 0,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11260": {
       "nx": 62,
       "ny": 127,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 0,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11290": {
       "nx": 60,
       "ny": 127,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
           "tmx": 7
         },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -2,
+          "sky12": "1",
+          "tmx": 6
+        },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11305": {
       "nx": 60,
       "ny": 128,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 2,
           "sky12": "4",
-          "tmx": 6
+          "tmx": 5
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 1,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": -1,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 2,
           "sky12": "1",
           "tmx": 7
         },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -3,
+          "sky12": "1",
+          "tmx": 6
+        },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11320": {
       "nx": 61,
       "ny": 129,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 2,
           "sky12": "1",
-          "tmx": 10
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -1,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 10
+          "tmx": 8
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11350": {
       "nx": 62,
       "ny": 129,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 6
+          "tmx": 5
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 1,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -2,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11380": {
       "nx": 59,
       "ny": 128,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
-          "tmn": 1,
+          "tmn": 2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": -2,
+          "popMax": 20,
+          "tmn": -4,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11410": {
       "nx": 59,
       "ny": 127,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 6
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
-          "tmn": 2,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": -1,
+          "popMax": 20,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11440": {
       "nx": 59,
       "ny": 127,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 6
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
-          "tmn": 2,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": -1,
+          "popMax": 20,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11470": {
       "nx": 58,
       "ny": 126,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
-          "tmn": 2,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": 0,
+          "popMax": 20,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11500": {
       "nx": 57,
       "ny": 127,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": -1,
+          "popMax": 20,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11530": {
       "nx": 58,
       "ny": 125,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 9
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
           "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 1,
+          "tmn": 0,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 1,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11545": {
       "nx": 59,
       "ny": 124,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 6
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
-          "tmn": 1,
+          "tmn": 2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -1,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11560": {
       "nx": 59,
       "ny": 126,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 6
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
-          "tmn": 2,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": 0,
+          "popMax": 20,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11590": {
       "nx": 59,
       "ny": 125,
       "days": {
-        "20261208": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 10
-        },
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 5,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
           "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 0
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "1",
+          "tmx": 6
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
         }
       },
-      "baseDate": "20261208"
+      "baseDate": "20261210"
     },
     "11620": {
       "nx": 59,
       "ny": 125,
       "days": {
-        "20261208": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 10
-        },
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 5,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
           "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 0
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "1",
+          "tmx": 6
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
         }
       },
-      "baseDate": "20261208"
+      "baseDate": "20261210"
     },
     "11650": {
       "nx": 61,
       "ny": 125,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 0,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11680": {
       "nx": 61,
       "ny": 125,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 0,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11710": {
       "nx": 62,
       "ny": 125,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 4,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 0,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "11740": {
       "nx": 62,
       "ny": 126,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 4,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 1,
+          "tmn": 0,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 1,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "28125": {
       "nx": 54,
       "ny": 125,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 3,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
           "sky12": "1",
           "tmx": 7
         },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -1,
+          "sky12": "1",
+          "tmx": 5
+        },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 6
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "28155": {
       "nx": 50,
       "ny": 124,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 3,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 6
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 0,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 6
+          "tmx": 5
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 6
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "28177": {
       "nx": 55,
       "ny": 124,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
-          "sky12": "1",
-          "tmx": 9
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
           "tmx": 7
         },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -2,
+          "sky12": "1",
+          "tmx": 6
+        },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 6
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "28185": {
       "nx": 54,
       "ny": 123,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 8
+          "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 3,
-          "sky12": "1",
-          "tmx": 9
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
           "sky12": "1",
           "tmx": 7
         },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -2,
+          "sky12": "1",
+          "tmx": 6
+        },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 6
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "28200": {
       "nx": 56,
       "ny": 123,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 9
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 2,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": -2,
           "sky12": "1",
           "tmx": 7
         },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -4,
+          "sky12": "1",
+          "tmx": 6
+        },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "28237": {
       "nx": 55,
       "ny": 125,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
-          "sky12": "1",
-          "tmx": 9
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
           "tmx": 7
         },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -2,
+          "sky12": "1",
+          "tmx": 6
+        },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 6
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "28245": {
       "nx": 56,
       "ny": 126,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": -1,
+          "popMax": 20,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "28275": {
       "nx": 58,
       "ny": 123,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
-          "tmn": 2,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
+          "tmn": 3,
           "sky12": "1",
           "tmx": 7
         },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -2,
+          "sky12": "1",
+          "tmx": 6
+        },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "28290": {
       "nx": 54,
       "ny": 127,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 1,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": -2,
+          "popMax": 20,
+          "tmn": -4,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "4",
+          "tmx": 6
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "28710": {
       "nx": 50,
       "ny": 130,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 2,
           "sky12": "4",
-          "tmx": 6
+          "tmx": 5
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 1,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 6
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": -2,
+          "popMax": 20,
+          "tmn": -4,
           "sky12": "1",
-          "tmx": 6
+          "tmx": 5
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "4",
+          "tmx": 5
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "28720": {
       "nx": 44,
       "ny": 123,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 5,
           "sky12": "4",
-          "tmx": 8
+          "tmx": 9
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
           "tmn": 4,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 6
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 2,
+          "tmn": 1,
           "sky12": "1",
-          "tmx": 6
+          "tmx": 5
         },
         "20261213": {
           "rain": false,
-          "popMax": 30
+          "popMax": 30,
+          "tmn": 2,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 20
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "30110": {
       "nx": 69,
       "ny": 100,
       "days": {
-        "20261209": {
+        "20261210": {
           "rain": true,
           "popMax": 60,
           "sky12": "4",
           "tmx": 7
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 8
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
           "tmn": 3,
           "sky12": "4",
-          "tmx": 8
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
           "tmn": -2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "30140": {
       "nx": 68,
       "ny": 99,
       "days": {
-        "20261209": {
+        "20261210": {
           "rain": true,
           "popMax": 60,
           "sky12": "4",
           "tmx": 7
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 8
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
           "tmn": 3,
           "sky12": "4",
-          "tmx": 8
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 0,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 6
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "30170": {
       "nx": 67,
       "ny": 100,
       "days": {
-        "20261209": {
+        "20261210": {
           "rain": true,
           "popMax": 60,
           "sky12": "4",
           "tmx": 7
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 8
         },
         "20261211": {
           "rain": false,
@@ -1474,31 +1467,31 @@
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 0,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "30200": {
       "nx": 67,
       "ny": 101,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 5,
           "sky12": "4",
           "tmx": 8
         },
@@ -1507,454 +1500,454 @@
           "popMax": 30,
           "tmn": 4,
           "sky12": "4",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 0,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "30230": {
       "nx": 68,
       "ny": 102,
       "days": {
-        "20261209": {
+        "20261210": {
           "rain": true,
           "popMax": 60,
           "sky12": "4",
           "tmx": 7
         },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261211": {
           "rain": false,
           "popMax": 30,
-          "tmn": 3,
+          "tmn": 4,
           "sky12": "4",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
           "tmn": -1,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "36110": {
       "nx": 65,
       "ny": 105,
       "days": {
-        "20261209": {
+        "20261210": {
           "rain": true,
           "popMax": 60,
           "sky12": "4",
           "tmx": 7
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 8
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
           "tmn": 3,
           "sky12": "3",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": -1,
+          "popMax": 20,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41111": {
       "nx": 60,
       "ny": 121,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -1,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41113": {
       "nx": 60,
       "ny": 120,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 9
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -1,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41115": {
       "nx": 61,
       "ny": 120,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "3",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 0,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41117": {
       "nx": 61,
       "ny": 120,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "3",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 0,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41131": {
       "nx": 62,
       "ny": 124,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 3,
-          "sky12": "1",
-          "tmx": 9
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 20,
-          "tmn": 0,
           "sky12": "1",
           "tmx": 8
         },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "1",
+          "tmx": 7
+        },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41133": {
       "nx": 63,
       "ny": 124,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
-          "popMax": 20,
-          "tmn": -1,
+          "popMax": 30,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41135": {
       "nx": 62,
       "ny": 123,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
-          "popMax": 20,
-          "tmn": 0,
+          "popMax": 30,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41150": {
       "nx": 61,
       "ny": 130,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 6
+          "tmx": 5
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -2,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41171": {
       "nx": 59,
       "ny": 123,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
-          "tmn": 2,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -1,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41173": {
       "nx": 60,
       "ny": 123,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 9
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 7
         },
@@ -1963,2628 +1956,1868 @@
           "popMax": 30,
           "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": 0,
+          "popMax": 20,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 1,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41192": {
       "nx": 56,
       "ny": 125,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 9
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": 0,
+          "popMax": 20,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41194": {
       "nx": 57,
       "ny": 125,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
-          "sky12": "1",
-          "tmx": 9
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
           "tmx": 8
         },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -1,
+          "sky12": "1",
+          "tmx": 7
+        },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41196": {
       "nx": 57,
       "ny": 126,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 1,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": -2,
+          "popMax": 20,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41210": {
       "nx": 58,
       "ny": 124,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
-          "tmn": 2,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 0,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41220": {
       "nx": 60,
       "ny": 115,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 8
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 4,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
           "tmn": -1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41250": {
       "nx": 62,
       "ny": 134,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 2,
           "sky12": "4",
-          "tmx": 5
+          "tmx": 4
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 0,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 6
         },
         "20261212": {
           "rain": false,
           "popMax": 20,
-          "tmn": -4,
+          "tmn": -5,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 5
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -4,
+          "sky12": "3",
+          "tmx": 6
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41271": {
       "nx": 58,
       "ny": 121,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -2,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41273": {
       "nx": 55,
       "ny": 120,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 8
+          "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 3,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -1,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41281": {
       "nx": 58,
       "ny": 129,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
-          "tmn": 1,
+          "tmn": 2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -2,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41285": {
       "nx": 56,
       "ny": 129,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 1,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -2,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41287": {
       "nx": 56,
       "ny": 129,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 1,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -2,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41290": {
       "nx": 60,
       "ny": 124,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 9
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -1,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41310": {
       "nx": 63,
       "ny": 127,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 0,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41360": {
       "nx": 64,
       "ny": 128,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 6
+          "tmx": 5
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 2,
           "sky12": "1",
-          "tmx": 10
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 20,
-          "tmn": -1,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41370": {
       "nx": 61,
       "ny": 118,
       "days": {
-        "20261209": {
+        "20261210": {
           "rain": true,
           "popMax": 60,
           "sky12": "4",
           "tmx": 7
         },
-        "20261210": {
+        "20261211": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
+          "tmn": 3,
           "sky12": "3",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": -1,
+          "popMax": 20,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41390": {
       "nx": 56,
       "ny": 123,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 9
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 2,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": -2,
           "sky12": "1",
           "tmx": 7
         },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -4,
+          "sky12": "1",
+          "tmx": 6
+        },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41410": {
       "nx": 59,
       "ny": 122,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 9
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 2,
           "sky12": "4",
           "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -1,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41430": {
       "nx": 60,
       "ny": 122,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -1,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41450": {
       "nx": 64,
       "ny": 126,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 9
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 3,
           "sky12": "1",
-          "tmx": 10
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -1,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41461": {
       "nx": 64,
       "ny": 119,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 2,
           "sky12": "4",
-          "tmx": 10
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": -2,
+          "popMax": 20,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41463": {
       "nx": 62,
       "ny": 120,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "3",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -1,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41465": {
       "nx": 61,
       "ny": 122,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 6
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 2,
           "sky12": "4",
-          "tmx": 6
+          "tmx": 5
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -1,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41480": {
       "nx": 56,
       "ny": 132,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 2,
           "sky12": "4",
-          "tmx": 6
+          "tmx": 5
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 1,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -3,
+          "tmn": -5,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -3,
+          "sky12": "4",
+          "tmx": 6
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41500": {
       "nx": 68,
       "ny": 120,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 5
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 2,
           "sky12": "3",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": -1,
+          "popMax": 20,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41550": {
       "nx": 65,
       "ny": 115,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 3,
           "sky12": "3",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -2,
+          "tmn": -3,
           "sky12": "1",
           "tmx": 8
         },
         "20261213": {
           "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
+          "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41570": {
       "nx": 54,
       "ny": 129,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 1,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -2,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "4",
+          "tmx": 6
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41590": {
       "nx": 59,
       "ny": 116,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 8
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 4,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 20,
-          "tmn": 0,
+          "popMax": 30,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41591": {
       "nx": 56,
       "ny": 118,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 8
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 4,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 20,
-          "tmn": 0,
+          "popMax": 30,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41593": {
       "nx": 58,
       "ny": 120,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 8
+          "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 2,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -2,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41595": {
       "nx": 60,
       "ny": 119,
       "days": {
-        "20261209": {
+        "20261210": {
           "rain": true,
           "popMax": 60,
           "sky12": "4",
           "tmx": 7
         },
-        "20261210": {
+        "20261211": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
+          "tmn": 3,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -1,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41597": {
       "nx": 62,
       "ny": 119,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
-          "tmx": 8
+          "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "3",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": 0,
+          "popMax": 20,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41610": {
       "nx": 65,
       "ny": 124,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 2,
           "sky12": "4",
-          "tmx": 6
+          "tmx": 5
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 2,
           "sky12": "3",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
-          "popMax": 20,
-          "tmn": -1,
+          "popMax": 30,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41630": {
       "nx": 60,
       "ny": 131,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 2,
           "sky12": "4",
           "tmx": 5
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
-          "tmn": 1,
+          "tmn": 2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -2,
+          "tmn": -4,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 5
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41650": {
       "nx": 64,
       "ny": 135,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 2,
           "sky12": "4",
-          "tmx": 6
+          "tmx": 5
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 1,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -4,
+          "tmn": -5,
+          "sky12": "1",
+          "tmx": 7
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -3,
           "sky12": "1",
           "tmx": 8
         },
-        "20261213": {
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41670": {
       "nx": 71,
       "ny": 121,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 5
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 2,
-          "sky12": "1",
-          "tmx": 9
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": -3,
           "sky12": "1",
           "tmx": 8
         },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -4,
+          "sky12": "1",
+          "tmx": 7
+        },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41800": {
       "nx": 61,
       "ny": 138,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 2,
           "sky12": "4",
-          "tmx": 6
+          "tmx": 5
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -4,
+          "tmn": -5,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -4,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41820": {
       "nx": 68,
       "ny": 132,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 6
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 2,
           "sky12": "4",
-          "tmx": 5
+          "tmx": 3
         },
         "20261211": {
           "rain": true,
           "popMax": 60,
           "tmn": 1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 20,
           "tmn": -4,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 5
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -3,
+          "sky12": "3",
+          "tmx": 6
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "41830": {
       "nx": 69,
       "ny": 126,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 5
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 2,
           "sky12": "4",
-          "tmx": 4
+          "tmx": 3
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 1,
           "sky12": "3",
-          "tmx": 7
+          "tmx": 6
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -3,
+          "tmn": -4,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 5
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -3,
+          "sky12": "3",
+          "tmx": 5
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "43111": {
       "nx": 70,
       "ny": 106,
       "days": {
-        "20261209": {
+        "20261210": {
           "rain": true,
           "popMax": 60,
           "sky12": "4",
           "tmx": 6
         },
-        "20261210": {
+        "20261211": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 7
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
           "tmn": 3,
           "sky12": "4",
-          "tmx": 7
+          "tmx": 6
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": -2,
+          "popMax": 20,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "4",
+          "tmx": 6
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "43112": {
       "nx": 69,
       "ny": 106,
       "days": {
-        "20261209": {
+        "20261210": {
           "rain": true,
           "popMax": 60,
           "sky12": "4",
           "tmx": 7
         },
-        "20261210": {
+        "20261211": {
           "rain": true,
           "popMax": 60,
           "tmn": 4,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 4,
           "sky12": "3",
-          "tmx": 8
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": -1,
+          "popMax": 20,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "43113": {
       "nx": 68,
       "ny": 107,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 5,
           "sky12": "4",
           "tmx": 8
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 4,
           "sky12": "3",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
-          "tmn": 0,
+          "popMax": 20,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 8
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 9
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "43114": {
       "nx": 69,
       "ny": 108,
       "days": {
-        "20261209": {
+        "20261210": {
           "rain": true,
           "popMax": 60,
           "sky12": "4",
           "tmx": 7
         },
-        "20261210": {
+        "20261211": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 4,
+          "tmn": 3,
           "sky12": "3",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
-          "popMax": 30,
+          "popMax": 20,
           "tmn": -2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "43130": {
       "nx": 76,
       "ny": 115,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
+          "rain": true,
+          "popMax": 60,
           "tmn": 3,
           "sky12": "4",
-          "tmx": 9
+          "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -2,
+          "tmn": -3,
           "sky12": "1",
           "tmx": 8
         },
         "20261213": {
           "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
+          "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "43150": {
       "nx": 80,
       "ny": 116,
       "days": {
-        "20261209": {
+        "20261210": {
           "rain": true,
           "popMax": 60,
           "sky12": "4",
           "tmx": 4
         },
-        "20261210": {
+        "20261211": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
-          "sky12": "4",
-          "tmx": 5
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 4,
+          "tmn": 2,
           "sky12": "3",
-          "tmx": 8
+          "tmx": 6
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
           "tmn": -2,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "3",
+          "tmx": 5
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "43720": {
       "nx": 74,
       "ny": 104,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 5
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 6
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 2,
           "sky12": "4",
-          "tmx": 8
+          "tmx": 6
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
           "tmn": -3,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "43730": {
       "nx": 71,
       "ny": 100,
       "days": {
-        "20261209": {
+        "20261210": {
           "rain": true,
           "popMax": 60,
           "sky12": "4",
           "tmx": 6
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 7
         },
         "20261211": {
           "rain": false,
           "popMax": 30,
           "tmn": 3,
           "sky12": "4",
-          "tmx": 8
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
           "tmn": -1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "43740": {
       "nx": 75,
       "ny": 97,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 6
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
+          "rain": true,
+          "popMax": 60,
+          "tmn": 2,
           "sky12": "4",
-          "tmx": 8
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -3,
+          "tmn": -2,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "43745": {
       "nx": 71,
       "ny": 110,
       "days": {
-        "20261209": {
+        "20261210": {
           "rain": true,
           "popMax": 60,
           "sky12": "4",
           "tmx": 7
         },
-        "20261210": {
+        "20261211": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
+          "tmn": 3,
           "sky12": "4",
           "tmx": 8
         },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 9
-        },
         "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -2,
+          "sky12": "1",
+          "tmx": 7
+        },
+        "20261213": {
           "rain": false,
           "popMax": 30,
           "tmn": -2,
-          "sky12": "1",
-          "tmx": 9
+          "sky12": "4",
+          "tmx": 7
         },
-        "20261213": {
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "43750": {
       "nx": 68,
       "ny": 111,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 6
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
-          "sky12": "3",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": -2,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "43760": {
-      "nx": 75,
-      "ny": 110,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 5
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 3,
-          "sky12": "4",
-          "tmx": 6
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": -2,
-          "sky12": "1",
-          "tmx": 7
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "43770": {
-      "nx": 71,
-      "ny": 114,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 6
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 7
         },
         "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": -2,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "43800": {
-      "nx": 84,
-      "ny": 114,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 4
-        },
-        "20261210": {
           "rain": true,
           "popMax": 60,
           "tmn": 2,
-          "sky12": "4",
-          "tmx": 5
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
           "sky12": "3",
-          "tmx": 7
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": -2,
-          "sky12": "1",
-          "tmx": 7
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "44131": {
-      "nx": 64,
-      "ny": 110,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 3,
-          "sky12": "4",
-          "tmx": 7
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
-          "sky12": "1",
-          "tmx": 9
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": -1,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "44133": {
-      "nx": 63,
-      "ny": 111,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
-          "sky12": "1",
-          "tmx": 9
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": -1,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "44150": {
-      "nx": 63,
-      "ny": 103,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
-          "sky12": "4",
-          "tmx": 9
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": -1,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "44180": {
-      "nx": 52,
-      "ny": 100,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 10
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 6,
-          "sky12": "4",
-          "tmx": 11
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 6,
-          "sky12": "4",
-          "tmx": 9
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
-          "sky12": "3",
-          "tmx": 9
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "44200": {
-      "nx": 60,
-      "ny": 110,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
-          "sky12": "1",
-          "tmx": 7
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "44210": {
-      "nx": 51,
-      "ny": 110,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 9
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
-          "sky12": "4",
-          "tmx": 7
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
-          "sky12": "3",
-          "tmx": 7
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "44230": {
-      "nx": 63,
-      "ny": 97,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 5,
-          "sky12": "4",
-          "tmx": 9
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 9
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
-          "sky12": "1",
-          "tmx": 9
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "44250": {
-      "nx": 65,
-      "ny": 99,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 6
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 7
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
-          "sky12": "4",
-          "tmx": 7
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "44270": {
-      "nx": 55,
-      "ny": 113,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 5,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
-          "sky12": "1",
-          "tmx": 7
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "44710": {
-      "nx": 69,
-      "ny": 96,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 7
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
-          "sky12": "4",
-          "tmx": 7
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": -1,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "44760": {
-      "nx": 58,
-      "ny": 98,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 5,
-          "sky12": "4",
-          "tmx": 9
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
-          "sky12": "3",
-          "tmx": 9
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
-          "sky12": "1",
-          "tmx": 9
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "44770": {
-      "nx": 55,
-      "ny": 94,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 6,
-          "sky12": "4",
-          "tmx": 9
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 9
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 1,
-          "sky12": "1",
-          "tmx": 9
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "44790": {
-      "nx": 58,
-      "ny": 102,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 7
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
-          "sky12": "4",
-          "tmx": 7
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
-          "sky12": "1",
-          "tmx": 7
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "44800": {
-      "nx": 53,
-      "ny": 105,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 9
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 5,
-          "sky12": "4",
-          "tmx": 9
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 4,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 1,
-          "sky12": "3",
-          "tmx": 8
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "44810": {
-      "nx": 56,
-      "ny": 107,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 5,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 3,
-          "sky12": "4",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 0,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "44825": {
-      "nx": 48,
-      "ny": 107,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 9
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 6,
-          "sky12": "4",
-          "tmx": 10
-        },
-        "20261211": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 5,
-          "sky12": "4",
-          "tmx": 9
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
-          "sky12": "3",
-          "tmx": 8
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "51110": {
-      "nx": 72,
-      "ny": 134,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 6
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 1,
-          "sky12": "4",
-          "tmx": 4
-        },
-        "20261211": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 1,
-          "sky12": "1",
           "tmx": 8
         },
         "20261212": {
@@ -4596,63 +3829,823 @@
         },
         "20261213": {
           "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "51130": {
-      "nx": 77,
-      "ny": 122,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
+          "popMax": 30,
+          "tmn": -2,
           "sky12": "4",
           "tmx": 7
         },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "43760": {
+      "nx": 75,
+      "ny": 110,
+      "days": {
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
           "sky12": "4",
           "tmx": 6
         },
         "20261211": {
           "rain": true,
           "popMax": 60,
+          "tmn": 2,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -3,
+          "sky12": "1",
+          "tmx": 6
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "3",
+          "tmx": 6
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "43770": {
+      "nx": 71,
+      "ny": 114,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 6
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 2,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -3,
+          "sky12": "1",
+          "tmx": 6
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "3",
+          "tmx": 6
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "43800": {
+      "nx": 84,
+      "ny": 114,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 4
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 2,
+          "sky12": "3",
+          "tmx": 5
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -3,
+          "sky12": "1",
+          "tmx": 5
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "3",
+          "tmx": 6
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "44131": {
+      "nx": 64,
+      "ny": 110,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
+          "sky12": "1",
+          "tmx": 7
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -3,
+          "sky12": "1",
+          "tmx": 7
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "44133": {
+      "nx": 63,
+      "ny": 111,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 4,
+          "sky12": "1",
+          "tmx": 7
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -2,
+          "sky12": "1",
+          "tmx": 7
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "44150": {
+      "nx": 63,
+      "ny": 103,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261211": {
+          "rain": false,
+          "popMax": 30,
           "tmn": 3,
           "sky12": "4",
+          "tmx": 8
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "1",
+          "tmx": 7
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "44180": {
+      "nx": 52,
+      "ny": 100,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 10
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 5,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 2,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 2,
+          "sky12": "4",
           "tmx": 9
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "44200": {
+      "nx": 60,
+      "ny": 110,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 4,
+          "sky12": "4",
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
           "tmn": -1,
           "sky12": "1",
-          "tmx": 9
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
-    "51150": {
-      "nx": 92,
-      "ny": 132,
+    "44210": {
+      "nx": 51,
+      "ny": 110,
       "days": {
-        "20261209": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 4,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "1",
+          "tmx": 6
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 6
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "44230": {
+      "nx": 63,
+      "ny": 97,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261211": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 3,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "1",
+          "tmx": 8
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "44250": {
+      "nx": 65,
+      "ny": 99,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261211": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 3,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "1",
+          "tmx": 6
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "3",
+          "tmx": 5
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "44270": {
+      "nx": 55,
+      "ny": 113,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 5,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "1",
+          "tmx": 6
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "44710": {
+      "nx": 69,
+      "ny": 96,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261211": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 3,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "1",
+          "tmx": 7
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "4",
+          "tmx": 6
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "44760": {
+      "nx": 58,
+      "ny": 98,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261211": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 3,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "1",
+          "tmx": 8
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "44770": {
+      "nx": 55,
+      "ny": 94,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 9
+        },
+        "20261211": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 4,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": 0,
+          "sky12": "1",
+          "tmx": 8
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "44790": {
+      "nx": 58,
+      "ny": 102,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261211": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 3,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "1",
+          "tmx": 6
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "4",
+          "tmx": 6
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "44800": {
+      "nx": 53,
+      "ny": 105,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 9
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 4,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "1",
+          "tmx": 8
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "44810": {
+      "nx": 56,
+      "ny": 107,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 4,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "1",
+          "tmx": 7
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "44825": {
+      "nx": 48,
+      "ny": 107,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 10
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 5,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 1,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 2,
+          "sky12": "4",
+          "tmx": 8
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "51110": {
+      "nx": 72,
+      "ny": 134,
+      "days": {
+        "20261210": {
           "rain": true,
           "popMax": 60,
           "sky12": "4",
           "tmx": 4
         },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 1,
+          "sky12": "1",
+          "tmx": 7
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -4,
+          "sky12": "1",
+          "tmx": 6
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "4",
+          "tmx": 6
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "51130": {
+      "nx": 77,
+      "ny": 122,
+      "days": {
         "20261210": {
           "rain": true,
           "popMax": 60,
+          "sky12": "4",
+          "tmx": 5
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
           "tmn": 3,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -3,
+          "sky12": "1",
+          "tmx": 7
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "51150": {
+      "nx": 92,
+      "ny": 132,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
           "sky12": "4",
           "tmx": 6
         },
@@ -4666,31 +4659,31 @@
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 0,
+          "tmn": -3,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "51170": {
       "nx": 96,
       "ny": 127,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 6
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
           "sky12": "4",
           "tmx": 8
         },
@@ -4704,31 +4697,31 @@
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 3,
+          "tmn": 1,
           "sky12": "1",
-          "tmx": 10
+          "tmx": 8
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 3,
+          "sky12": "3",
+          "tmx": 9
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "51190": {
       "nx": 95,
       "ny": 119,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 1
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 0,
           "sky12": "4",
           "tmx": 3
         },
@@ -4737,7 +4730,121 @@
           "popMax": 60,
           "tmn": 1,
           "sky12": "1",
+          "tmx": 4
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -7,
+          "sky12": "1",
+          "tmx": 5
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -4,
+          "sky12": "3",
           "tmx": 6
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "51210": {
+      "nx": 87,
+      "ny": 141,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
+          "sky12": "1",
+          "tmx": 8
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "1",
+          "tmx": 8
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 2,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "51230": {
+      "nx": 98,
+      "ny": 123,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
+          "sky12": "1",
+          "tmx": 9
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -1,
+          "sky12": "1",
+          "tmx": 8
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "51720": {
+      "nx": 76,
+      "ny": 131,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 3
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 2,
+          "sky12": "1",
+          "tmx": 7
         },
         "20261212": {
           "rain": false,
@@ -4748,223 +4855,147 @@
         },
         "20261213": {
           "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "51210": {
-      "nx": 87,
-      "ny": 141,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "3",
           "tmx": 6
         },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 3,
-          "sky12": "4",
-          "tmx": 7
-        },
-        "20261211": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 4,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 2,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261213": {
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
-    "51230": {
-      "nx": 98,
-      "ny": 123,
+    "51730": {
+      "nx": 80,
+      "ny": 126,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 5
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
-          "sky12": "4",
-          "tmx": 7
-        },
-        "20261211": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 4,
-          "sky12": "1",
-          "tmx": 10
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 1,
-          "sky12": "1",
-          "tmx": 9
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "51720": {
-      "nx": 76,
-      "ny": 131,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 5
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 2,
           "sky12": "4",
           "tmx": 4
         },
         "20261211": {
           "rain": true,
           "popMax": 60,
-          "tmn": 2,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": -3,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "51730": {
-      "nx": 80,
-      "ny": 126,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 5
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 2,
-          "sky12": "4",
-          "tmx": 5
-        },
-        "20261211": {
-          "rain": true,
-          "popMax": 60,
           "tmn": 1,
           "sky12": "4",
-          "tmx": 8
+          "tmx": 5
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
           "tmn": -4,
           "sky12": "1",
-          "tmx": 7
+          "tmx": 5
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -4,
+          "sky12": "3",
+          "tmx": 6
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "51750": {
       "nx": 86,
       "ny": 119,
       "days": {
-        "20261209": {
+        "20261210": {
           "rain": true,
           "popMax": 60,
           "sky12": "4",
           "tmx": 5
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 2,
-          "sky12": "4",
-          "tmx": 6
         },
         "20261211": {
           "rain": true,
           "popMax": 60,
           "tmn": 2,
           "sky12": "3",
-          "tmx": 9
+          "tmx": 6
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -2,
+          "tmn": -4,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 6
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "51760": {
       "nx": 86,
       "ny": 128,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 1
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 0,
           "sky12": "4",
-          "tmx": 3
+          "tmx": 2
         },
         "20261211": {
           "rain": true,
           "popMax": 60,
-          "tmn": 1,
+          "tmn": 0,
           "sky12": "4",
+          "tmx": 2
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -9,
+          "sky12": "1",
+          "tmx": 3
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -6,
+          "sky12": "3",
+          "tmx": 4
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "51770": {
+      "nx": 90,
+      "ny": 123,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 3
+        },
+        "20261211": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 1,
+          "sky12": "3",
           "tmx": 4
         },
         "20261212": {
@@ -4976,177 +5007,25 @@
         },
         "20261213": {
           "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "51770": {
-      "nx": 90,
-      "ny": 123,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 2
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 1,
-          "sky12": "4",
-          "tmx": 4
-        },
-        "20261211": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 1,
-          "sky12": "3",
-          "tmx": 6
-        },
-        "20261212": {
-          "rain": false,
           "popMax": 30,
           "tmn": -4,
-          "sky12": "1",
+          "sky12": "4",
           "tmx": 6
         },
-        "20261213": {
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     },
     "51780": {
       "nx": 65,
       "ny": 141,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 5
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 1,
-          "sky12": "4",
-          "tmx": 4
-        },
-        "20261211": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 0,
-          "sky12": "1",
-          "tmx": 6
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": -4,
-          "sky12": "1",
-          "tmx": 6
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "51790": {
-      "nx": 72,
-      "ny": 139,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 4
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 1,
-          "sky12": "4",
-          "tmx": 4
-        },
-        "20261211": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": -1,
-          "sky12": "1",
-          "tmx": 6
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 20,
-          "tmn": -4,
-          "sky12": "1",
-          "tmx": 6
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "51800": {
-      "nx": 77,
-      "ny": 139,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 6
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 2,
-          "sky12": "4",
-          "tmx": 5
-        },
-        "20261211": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 0,
-          "sky12": "1",
-          "tmx": 8
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": -4,
-          "sky12": "1",
-          "tmx": 7
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "51810": {
-      "nx": 82,
-      "ny": 138,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 1
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 0,
           "sky12": "4",
           "tmx": 3
         },
@@ -5154,98 +5033,219 @@
           "rain": true,
           "popMax": 60,
           "tmn": 0,
-          "sky12": "3",
+          "sky12": "1",
           "tmx": 5
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": -7,
+          "tmn": -5,
+          "sky12": "1",
+          "tmx": 4
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -3,
+          "sky12": "1",
+          "tmx": 6
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "51790": {
+      "nx": 72,
+      "ny": 139,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 3
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 0,
+          "sky12": "1",
+          "tmx": 6
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 20,
+          "tmn": -5,
           "sky12": "1",
           "tmx": 5
         },
         "20261213": {
           "rain": false,
+          "popMax": 30,
+          "tmn": -3,
+          "sky12": "4",
+          "tmx": 7
+        },
+        "20261214": {
+          "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
+    },
+    "51800": {
+      "nx": 77,
+      "ny": 139,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 4
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 0,
+          "sky12": "1",
+          "tmx": 7
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -5,
+          "sky12": "1",
+          "tmx": 6
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -3,
+          "sky12": "3",
+          "tmx": 7
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "51810": {
+      "nx": 82,
+      "ny": 138,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 1
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": -1,
+          "sky12": "3",
+          "tmx": 3
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -8,
+          "sky12": "1",
+          "tmx": 2
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -6,
+          "sky12": "3",
+          "tmx": 3
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
     },
     "51820": {
       "nx": 85,
       "ny": 145,
       "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 5
-        },
         "20261210": {
           "rain": true,
           "popMax": 60,
-          "tmn": 3,
-          "sky12": "4",
-          "tmx": 5
-        },
-        "20261211": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 3,
-          "sky12": "3",
-          "tmx": 7
-        },
-        "20261212": {
-          "rain": false,
-          "popMax": 30,
-          "tmn": 1,
-          "sky12": "1",
-          "tmx": 7
-        },
-        "20261213": {
-          "rain": false,
-          "popMax": 30
-        }
-      },
-      "baseDate": "20261209"
-    },
-    "51830": {
-      "nx": 88,
-      "ny": 138,
-      "days": {
-        "20261209": {
-          "rain": true,
-          "popMax": 60,
-          "sky12": "4",
-          "tmx": 5
-        },
-        "20261210": {
-          "rain": true,
-          "popMax": 60,
-          "tmn": 2,
           "sky12": "4",
           "tmx": 6
         },
         "20261211": {
           "rain": true,
           "popMax": 60,
-          "tmn": 4,
+          "tmn": 2,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261212": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": -2,
+          "sky12": "1",
+          "tmx": 7
+        },
+        "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "1",
+          "tmx": 8
+        },
+        "20261214": {
+          "rain": false,
+          "popMax": 30
+        }
+      },
+      "baseDate": "20261210"
+    },
+    "51830": {
+      "nx": 88,
+      "ny": 138,
+      "days": {
+        "20261210": {
+          "rain": true,
+          "popMax": 60,
+          "sky12": "4",
+          "tmx": 6
+        },
+        "20261211": {
+          "rain": true,
+          "popMax": 60,
+          "tmn": 3,
           "sky12": "1",
           "tmx": 8
         },
         "20261212": {
           "rain": false,
           "popMax": 30,
-          "tmn": 1,
+          "tmn": -1,
           "sky12": "1",
-          "tmx": 8
+          "tmx": 7
         },
         "20261213": {
+          "rain": false,
+          "popMax": 30,
+          "tmn": 0,
+          "sky12": "3",
+          "tmx": 8
+        },
+        "20261214": {
           "rain": false,
           "popMax": 30
         }
       },
-      "baseDate": "20261209"
+      "baseDate": "20261210"
     }
   },
   "mid": {
@@ -5256,108 +5256,108 @@
       "rnSt6Am": 10,
       "rnSt6Pm": 10,
       "rnSt7Am": 10,
-      "rnSt7Pm": 10,
+      "rnSt7Pm": 60,
       "rnSt8": 30,
-      "rnSt9": 30,
+      "rnSt9": 10,
       "rnSt10": 10,
       "wf5Am": "흐림",
       "wf5Pm": "흐림",
       "wf6Am": "맑음",
-      "wf6Pm": "맑음",
-      "wf7Am": "맑음",
-      "wf7Pm": "맑음",
+      "wf6Pm": "흐림",
+      "wf7Am": "흐림",
+      "wf7Pm": "흐리고 한때 비",
       "wf8": "흐림",
-      "wf9": "흐림",
-      "wf10": "맑음",
-      "tmFc": "202612081800"
+      "wf9": "맑음",
+      "wf10": "흐림",
+      "tmFc": "202612091800"
     },
     "11C20000": {
       "regId": "11C20000",
-      "rnSt5Am": 10,
+      "rnSt5Am": 30,
       "rnSt5Pm": 10,
       "rnSt6Am": 10,
       "rnSt6Pm": 10,
-      "rnSt7Am": 10,
-      "rnSt7Pm": 10,
+      "rnSt7Am": 30,
+      "rnSt7Pm": 60,
       "rnSt8": 30,
-      "rnSt9": 30,
-      "rnSt10": 10,
-      "wf5Am": "흐림",
-      "wf5Pm": "흐림",
-      "wf6Am": "흐림",
-      "wf6Pm": "맑음",
-      "wf7Am": "맑음",
-      "wf7Pm": "맑음",
-      "wf8": "흐림",
-      "wf9": "흐림",
-      "wf10": "맑음",
-      "tmFc": "202612081800"
-    },
-    "11C10000": {
-      "regId": "11C10000",
-      "rnSt5Am": 10,
-      "rnSt5Pm": 10,
-      "rnSt6Am": 10,
-      "rnSt6Pm": 10,
-      "rnSt7Am": 10,
-      "rnSt7Pm": 10,
-      "rnSt8": 30,
-      "rnSt9": 60,
-      "rnSt10": 10,
-      "wf5Am": "흐림",
-      "wf5Pm": "흐림",
-      "wf6Am": "흐림",
-      "wf6Pm": "흐림",
-      "wf7Am": "맑음",
-      "wf7Pm": "맑음",
-      "wf8": "흐림",
-      "wf9": "흐리고 한때 비/눈",
-      "wf10": "맑음",
-      "tmFc": "202612081800"
-    },
-    "11D10000": {
-      "regId": "11D10000",
-      "rnSt5Am": 10,
-      "rnSt5Pm": 10,
-      "rnSt6Am": 30,
-      "rnSt6Pm": 30,
-      "rnSt7Am": 10,
-      "rnSt7Pm": 10,
-      "rnSt8": 30,
-      "rnSt9": 30,
-      "rnSt10": 10,
-      "wf5Am": "흐림",
-      "wf5Pm": "흐림",
-      "wf6Am": "흐림",
-      "wf6Pm": "흐림",
-      "wf7Am": "맑음",
-      "wf7Pm": "흐림",
-      "wf8": "흐림",
-      "wf9": "흐림",
-      "wf10": "맑음",
-      "tmFc": "202612081800"
-    },
-    "11D20000": {
-      "regId": "11D20000",
-      "rnSt5Am": 10,
-      "rnSt5Pm": 30,
-      "rnSt6Am": 60,
-      "rnSt6Pm": 60,
-      "rnSt7Am": 60,
-      "rnSt7Pm": 30,
-      "rnSt8": 30,
-      "rnSt9": 30,
+      "rnSt9": 10,
       "rnSt10": 30,
       "wf5Am": "흐림",
       "wf5Pm": "흐림",
-      "wf6Am": "흐리고 비/눈",
-      "wf6Pm": "흐리고 눈",
-      "wf7Am": "흐리고 눈",
-      "wf7Pm": "흐림",
+      "wf6Am": "맑음",
+      "wf6Pm": "흐림",
+      "wf7Am": "흐림",
+      "wf7Pm": "흐리고 비",
       "wf8": "흐림",
-      "wf9": "흐림",
+      "wf9": "맑음",
+      "wf10": "흐림",
+      "tmFc": "202612091800"
+    },
+    "11C10000": {
+      "regId": "11C10000",
+      "rnSt5Am": 30,
+      "rnSt5Pm": 10,
+      "rnSt6Am": 10,
+      "rnSt6Pm": 10,
+      "rnSt7Am": 10,
+      "rnSt7Pm": 60,
+      "rnSt8": 60,
+      "rnSt9": 10,
+      "rnSt10": 30,
+      "wf5Am": "흐림",
+      "wf5Pm": "흐림",
+      "wf6Am": "맑음",
+      "wf6Pm": "흐림",
+      "wf7Am": "흐림",
+      "wf7Pm": "흐리고 비",
+      "wf8": "흐리고 한때 비",
+      "wf9": "맑음",
+      "wf10": "흐림",
+      "tmFc": "202612091800"
+    },
+    "11D10000": {
+      "regId": "11D10000",
+      "rnSt5Am": 30,
+      "rnSt5Pm": 30,
+      "rnSt6Am": 10,
+      "rnSt6Pm": 10,
+      "rnSt7Am": 10,
+      "rnSt7Pm": 60,
+      "rnSt8": 60,
+      "rnSt9": 10,
+      "rnSt10": 10,
+      "wf5Am": "흐림",
+      "wf5Pm": "흐림",
+      "wf6Am": "맑음",
+      "wf6Pm": "흐림",
+      "wf7Am": "흐림",
+      "wf7Pm": "흐리고 한때 비/눈",
+      "wf8": "흐리고 한때 비/눈",
+      "wf9": "맑음",
       "wf10": "맑음",
-      "tmFc": "202612081800"
+      "tmFc": "202612091800"
+    },
+    "11D20000": {
+      "regId": "11D20000",
+      "rnSt5Am": 60,
+      "rnSt5Pm": 60,
+      "rnSt6Am": 60,
+      "rnSt6Pm": 30,
+      "rnSt7Am": 10,
+      "rnSt7Pm": 60,
+      "rnSt8": 60,
+      "rnSt9": 10,
+      "rnSt10": 30,
+      "wf5Am": "흐리고 비/눈",
+      "wf5Pm": "흐리고 눈",
+      "wf6Am": "흐리고 눈",
+      "wf6Pm": "흐림",
+      "wf7Am": "흐림",
+      "wf7Pm": "흐리고 한때 비/눈",
+      "wf8": "흐리고 한때 비/눈",
+      "wf9": "맑음",
+      "wf10": "맑음",
+      "tmFc": "202612091800"
     }
   }
 }

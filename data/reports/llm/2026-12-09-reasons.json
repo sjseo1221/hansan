@@ -16,11 +16,11 @@
     "costUsd": 2.6276
   },
   "reasons": {
-    "needed": 9669,
-    "reused": 15,
+    "needed": 9709,
+    "reused": 9,
     "generated": 0,
     "invalid": 0,
-    "failed": 9654,
+    "failed": 9700,
     "skippedBudget": 0
   },
   "reviews": {
@@ -41,6 +41,6 @@
     "skippedBudget": 0
   },
   "failures": {
-    "HTTP_429": 9654
+    "HTTP_429": 9700
   }
 }

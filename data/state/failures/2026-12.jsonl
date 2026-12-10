@@ -2344,3 +2344,7 @@
 {"at":"2026-12-11T05:23:39.613+09:00","source":"naver_trend","placeId":"kto-2774468","code":"EMPTY","message":"요청 실패"}
 {"at":"2026-12-11T05:23:39.613+09:00","source":"naver_trend","placeId":"kto-2786012","code":"EMPTY","message":"요청 실패"}
 {"at":"2026-12-11T05:23:39.613+09:00","source":"naver_trend","placeId":"kto-2789008","code":"EMPTY","message":"요청 실패"}
+{"at":"2026-12-11T05:40:39.723+09:00","source":"tour_hub","signguCd":"28110","code":"EMPTY","message":"빈 응답"}
+{"at":"2026-12-11T05:40:39.723+09:00","source":"tour_hub","signguCd":"28140","code":"EMPTY","message":"빈 응답"}
+{"at":"2026-12-11T05:40:39.723+09:00","source":"tour_hub","signguCd":"28260","code":"EMPTY","message":"빈 응답"}
+{"at":"2026-12-11T05:40:39.723+09:00","source":"tour_hub","signguCd":"41590","code":"EMPTY","message":"빈 응답"}

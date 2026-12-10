@@ -20,8 +20,8 @@
     "reused": 0,
     "generated": 0,
     "invalid": 0,
-    "failed": 9543,
-    "skippedBudget": 174
+    "failed": 9577,
+    "skippedBudget": 140
   },
   "reviews": {
     "needed": 0,
@@ -41,6 +41,6 @@
     "skippedBudget": 0
   },
   "failures": {
-    "HTTP_429": 9543
+    "HTTP_429": 9577
   }
 }

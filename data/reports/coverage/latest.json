@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "places": {
     "total": 3747,
     "visible": 3691,
@@ -10,7 +10,7 @@
     "cnctrLinked": 3691,
     "forecastToday": 3691,
     "forecastStale": 0,
-    "forecastFlat": 24,
+    "forecastFlat": 20,
     "trendWeekly": 2704,
     "trendBackfill": 3636,
     "blog": 3691,
@@ -21,7 +21,7 @@
     "ggLinkedDong": 599,
     "operation": 3686,
     "operationCautionToday": 393,
-    "closedToday": 5
+    "closedToday": 54
   },
   "scores": {
     "popularity": 3636,
@@ -30,8 +30,7 @@
     "trendMedianAdjusted": 0,
     "longTerm": 1602,
     "usualToday": {
-      "history": 3645,
-      "history_provisional": 46
+      "history": 3691
     },
     "patternBasisToday": {
       "category": 2134,
@@ -46,17 +45,6 @@
     "street_market"
   ],
   "typesByDate": {
-    "2026-12-11": {
-      "famous_spot": 339,
-      "moderate_hotspot": 250,
-      "timing_game": 41,
-      "early_hotspot": 16,
-      "time_slot": 8,
-      "hidden_classic": 76,
-      "hidden_classic_candidates": 0,
-      "insufficient_any": 2433,
-      "recommended": 622
-    },
     "2026-12-12": {
       "famous_spot": 247,
       "moderate_hotspot": 300,
@@ -125,14 +113,14 @@
     },
     "2026-12-18": {
       "famous_spot": 336,
-      "moderate_hotspot": 264,
-      "timing_game": 46,
+      "moderate_hotspot": 265,
+      "timing_game": 45,
       "early_hotspot": 15,
       "time_slot": 8,
       "hidden_classic": 74,
       "hidden_classic_candidates": 0,
       "insufficient_any": 2432,
-      "recommended": 622
+      "recommended": 624
     },
     "2026-12-19": {
       "famous_spot": 240,
@@ -199,6 +187,17 @@
       "hidden_classic_candidates": 0,
       "insufficient_any": 2429,
       "recommended": 603
+    },
+    "2026-12-25": {
+      "famous_spot": 211,
+      "moderate_hotspot": 285,
+      "timing_game": 60,
+      "early_hotspot": 5,
+      "time_slot": 11,
+      "hidden_classic": 34,
+      "hidden_classic_candidates": 0,
+      "insufficient_any": 2379,
+      "recommended": 495
     }
   }
 }

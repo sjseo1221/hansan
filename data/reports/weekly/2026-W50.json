@@ -1,0 +1,148 @@
+{
+  "week": "2026-W50",
+  "days": [
+    "2026-12-07",
+    "2026-12-13"
+  ],
+  "accuracy": {
+    "recommendedHigh": 2275,
+    "evaluable": 28,
+    "excluded": 2247,
+    "quiet": 18,
+    "rate": 64.3
+  },
+  "types": {
+    "moderate_hotspot": 873,
+    "famous_spot": 1955,
+    "hidden_classic": 456,
+    "timing_game": 1454,
+    "early_hotspot": 80,
+    "time_slot": 39
+  },
+  "recLogDays": 7,
+  "failures": {
+    "naver_trend EMPTY": 891,
+    "tour_hub EMPTY": 286,
+    "seoul_citydata UNPARSEABLE": 5,
+    "seoul_citydata ERROR-500": 1,
+    "seoul_citydata INFO-000": 25,
+    "tour_operation EMPTY": 2,
+    "cnctr NET_UND_ERR_CONNECT_TIMEOUT": 10
+  },
+  "usage": [
+    {
+      "service": "tour",
+      "per": "day",
+      "used": 610,
+      "limit": 1000,
+      "pct": 61,
+      "warn": false,
+      "note": "TourAPI KorService2 개발계정 — 기능 합산으로 보임"
+    },
+    {
+      "service": "cnctr",
+      "per": "day",
+      "used": 150,
+      "limit": 1000,
+      "pct": 15,
+      "warn": false
+    },
+    {
+      "service": "datalab",
+      "per": "day",
+      "used": 1,
+      "limit": 1000,
+      "pct": 0.1,
+      "warn": false
+    },
+    {
+      "service": "kma",
+      "per": "day",
+      "used": 135,
+      "limit": 10000,
+      "pct": 1.4,
+      "warn": false
+    },
+    {
+      "service": "kasi",
+      "per": "day",
+      "used": 3,
+      "limit": 10000,
+      "pct": 0,
+      "warn": false
+    },
+    {
+      "service": "tour_hub",
+      "per": "day",
+      "used": 133,
+      "limit": 1000,
+      "pct": 13.3,
+      "warn": false,
+      "note": "관광공사 기초지자체 중심 관광지 개발계정"
+    },
+    {
+      "service": "seoul_citydata",
+      "per": "day",
+      "used": 2910,
+      "limit": 3000,
+      "pct": 97,
+      "warn": true,
+      "note": "미등록 키 한도 미확인 — 우리 상한을 한도로 본다"
+    },
+    {
+      "service": "naver_search",
+      "per": "day",
+      "used": 1570,
+      "limit": 25000,
+      "pct": 6.3,
+      "warn": false,
+      "note": "API HUB 정오표 25,000/일(월 775,000 과 상충 — 보수적으로)"
+    },
+    {
+      "service": "naver_trend",
+      "per": "month",
+      "used": 785,
+      "limit": 50000,
+      "pct": 1.6,
+      "warn": false
+    }
+  ],
+  "openai": {
+    "generationWeekUsd": 0,
+    "generationMonthUsd": 2.6276,
+    "chatMonthUsd": 0,
+    "budgetUsd": 20
+  },
+  "visits": {
+    "visit": 2,
+    "detail": 0,
+    "chat": 0
+  },
+  "actionsMinutes": 450,
+  "coverage": {
+    "places": {
+      "total": 3748,
+      "visible": 3689,
+      "hidden": 2,
+      "stale": 59
+    },
+    "sources": {
+      "cnctrLinked": 3689,
+      "forecastToday": 3689,
+      "forecastStale": 0,
+      "forecastFlat": 24,
+      "trendWeekly": 2263,
+      "trendBackfill": 3633,
+      "blog": 3688,
+      "seoulLinked": 32,
+      "seoulPatterns": 121,
+      "ggLinked": 617,
+      "navRanked": 1745,
+      "ggLinkedDong": 598,
+      "operation": 3687,
+      "operationCautionToday": 394,
+      "closedToday": 560
+    }
+  },
+  "complete": true
+}

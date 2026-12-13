@@ -2453,3 +2453,6 @@
 {"at":"2026-12-13T05:40:52.455+09:00","source":"tour_hub","signguCd":"28140","code":"EMPTY","message":"빈 응답"}
 {"at":"2026-12-13T05:40:52.455+09:00","source":"tour_hub","signguCd":"28260","code":"EMPTY","message":"빈 응답"}
 {"at":"2026-12-13T05:40:52.455+09:00","source":"tour_hub","signguCd":"41590","code":"EMPTY","message":"빈 응답"}
+{"at":"2026-12-13T11:17:59.430+09:00","source":"seoul_citydata","areaCd":"POI101","code":"INFO-000","message":"정상 처리되었습니다."}
+{"at":"2026-12-13T11:17:59.430+09:00","source":"seoul_citydata","areaCd":"POI102","code":"INFO-000","message":"정상 처리되었습니다."}
+{"at":"2026-12-13T11:17:59.430+09:00","source":"seoul_citydata","areaCd":"POI103","code":"INFO-000","message":"정상 처리되었습니다."}

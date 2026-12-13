@@ -28,8 +28,8 @@
     "reused": 8,
     "fewPosts": 0,
     "judged": 0,
-    "failed": 300,
-    "skipped": 657
+    "failed": 0,
+    "skipped": 957
   },
   "known": {
     "needed": 964,
@@ -41,6 +41,6 @@
     "skippedBudget": 0
   },
   "failures": {
-    "HTTP_429": 327
+    "HTTP_429": 27
   }
 }

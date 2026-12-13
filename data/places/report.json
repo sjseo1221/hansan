@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-14",
   "attractions": 4315,
   "matched": {
-    "exact": 3351,
-    "normalized": 255,
-    "partial": 127,
-    "total": 3733,
+    "exact": 3344,
+    "normalized": 257,
+    "partial": 130,
+    "total": 3731,
     "ambiguous": 4,
     "duplicates": 18
   },
   "matchRate": 0.865,
   "unmatched": {
-    "count": 582,
+    "count": 584,
     "list": [
       {
         "signguCd": "11110",
@@ -681,11 +681,6 @@
       {
         "signguCd": "28710",
         "signguNm": "강화군",
-        "tAtsNm": "강화자연휴양림"
-      },
-      {
-        "signguCd": "28710",
-        "signguNm": "강화군",
         "tAtsNm": "도솔미술관"
       },
       {
@@ -927,6 +922,11 @@
         "signguCd": "41150",
         "signguNm": "의정부시",
         "tAtsNm": "서계박세당 사랑채"
+      },
+      {
+        "signguCd": "41171",
+        "signguNm": "안양시 만안구",
+        "tAtsNm": "염불암(경기)"
       },
       {
         "signguCd": "41192",
@@ -2026,6 +2026,11 @@
       {
         "signguCd": "44150",
         "signguNm": "공주시",
+        "tAtsNm": "공주민속극박물관"
+      },
+      {
+        "signguCd": "44150",
+        "signguNm": "공주시",
         "tAtsNm": "공주역사영상관"
       },
       {
@@ -2664,6 +2669,11 @@
         "tAtsNm": "장암산 활공장"
       },
       {
+        "signguCd": "51760",
+        "signguNm": "평창군",
+        "tAtsNm": "평창 스키점프 전망대"
+      },
+      {
         "signguCd": "51770",
         "signguNm": "정선군",
         "tAtsNm": "동강생태체험학습장"
@@ -2952,20 +2962,20 @@
     "연곡해변솔향기캠핑장(AC05)"
   ],
   "excludedByCoord": [
+    "방배배수지체육공원(2763871)",
     "호국지장사(서울)(486625)",
     "대치유수지체육공원(2733970)",
     "성촌공원(2760249)",
-    "방배배수지체육공원(2763871)",
     "서울책보고(2606740)",
     "청리단길(4169796)",
     "청일조계지 경계 계단(3076625)",
     "부평 굴포누리 기후변화체험관(3456754)",
     "한국가스공사 가스과학관(2767868)",
+    "서해수호관(2649844)",
     "밤일마을 음식문화거리(4086165)",
     "구리시곤충생태관(129549)",
     "성령대군묘(920339)",
     "시화조력문화관(2463284)",
-    "서해수호관(2649844)",
     "오산반려동물테마파크(2930689)",
     "보령목재문화체험장(3453008)",
     "현충사 달빛야행(2865122)",
@@ -3710,6 +3720,11 @@
       "staleSince": "2026-12-07"
     },
     {
+      "placeId": "kto-130171",
+      "name": "공주민속극박물관",
+      "staleSince": "2026-12-14"
+    },
+    {
       "placeId": "kto-1603482",
       "name": "남산 야외식물원",
       "staleSince": "2026-12-07"
@@ -3758,6 +3773,11 @@
       "placeId": "kto-2539574",
       "name": "봉선저수지",
       "staleSince": "2026-11-09"
+    },
+    {
+      "placeId": "kto-2603462",
+      "name": "평창 스키점프 전망대",
+      "staleSince": "2026-12-14"
     },
     {
       "placeId": "kto-2606740",
@@ -3895,6 +3915,11 @@
       "staleSince": "2026-11-02"
     },
     {
+      "placeId": "kto-337513",
+      "name": "염불암(경기)",
+      "staleSince": "2026-12-14"
+    },
+    {
       "placeId": "kto-3545967",
       "name": "정동진",
       "staleSince": "2026-10-12"
@@ -3926,12 +3951,12 @@
     }
   ],
   "places": {
-    "total": 3747,
-    "visible": 3691,
-    "hidden": 56,
+    "total": 3748,
+    "visible": 3689,
+    "hidden": 59,
     "byProvince": {
       "11": 563,
-      "28": 258,
+      "28": 259,
       "30": 99,
       "36": 31,
       "41": 1066,
@@ -3946,7 +3971,7 @@
       "exhibition": 460,
       "heritage": 1052,
       "walking_trail": 256,
-      "leisure_sports": 35
+      "leisure_sports": 36
     },
     "seoulLinked": 32
   },
@@ -3956,18 +3981,19 @@
     "operation": 0
   },
   "keywordChanged": [
-    "kto-128171",
-    "kto-2821072"
+    "kto-1025514",
+    "kto-129275",
+    "kto-2027172"
   ],
   "shrinkBlocked": false,
   "warnings": [],
-  "operationFilled": 3727,
+  "operationFilled": 3731,
   "tour": {
     "sigungu": 147,
     "sigunguFailed": false,
     "provincesOk": 8,
     "provincesFailed": 0,
     "provincesKept": 0,
-    "candidates": 10968
+    "candidates": 10965
   }
 }

@@ -1,7 +1,63 @@
 {
-  "fetchedAt": "2026-12-07T04:50:37.817+09:00",
+  "fetchedAt": "2026-12-14T04:50:53.200+09:00",
   "source": "TourAPI areaBasedList2",
   "candidates": [
+    {
+      "contentid": "2461651",
+      "contenttypeid": "12",
+      "title": "우주측지관측센터",
+      "addr1": "세종특별자치시 세종동 산182 우주측지관측센터",
+      "mapx": 127.3028782117,
+      "mapy": 36.5228339968,
+      "lDongRegnCd": "36",
+      "lDongSignguCd": "110",
+      "lclsSystm1": "EX",
+      "lclsSystm2": "EX06",
+      "lclsSystm3": "EX061000",
+      "modifiedtime": "20261211112847"
+    },
+    {
+      "contentid": "2761431",
+      "contenttypeid": "12",
+      "title": "바람재쉼터",
+      "addr1": "세종특별자치시 금남면 영대리",
+      "mapx": 127.3247,
+      "mapy": 36.4476,
+      "lDongRegnCd": "36",
+      "lDongSignguCd": "110",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE03",
+      "lclsSystm3": "VE030100",
+      "modifiedtime": "20261211104124"
+    },
+    {
+      "contentid": "2717492",
+      "contenttypeid": "12",
+      "title": "비녀랑 한복이랑",
+      "addr1": "세종특별자치시 조치원읍 안터길 107",
+      "mapx": 127.2872595047,
+      "mapy": 36.6297188509,
+      "lDongRegnCd": "36",
+      "lDongSignguCd": "110",
+      "lclsSystm1": "EX",
+      "lclsSystm2": "EX07",
+      "lclsSystm3": "EX070200",
+      "modifiedtime": "20261210090633"
+    },
+    {
+      "contentid": "1951651",
+      "contenttypeid": "12",
+      "title": "김종서 장군 묘",
+      "addr1": "세종특별자치시 장군면 대교리",
+      "mapx": 127.2158498716,
+      "mapy": 36.5225638183,
+      "lDongRegnCd": "36",
+      "lDongSignguCd": "110",
+      "lclsSystm1": "HS",
+      "lclsSystm2": "HS01",
+      "lclsSystm3": "HS010800",
+      "modifiedtime": "20261209091417"
+    },
     {
       "contentid": "730441",
       "contenttypeid": "12",
@@ -43,20 +99,6 @@
       "lclsSystm2": "EX01",
       "lclsSystm3": "EX010100",
       "modifiedtime": "20261120093537"
-    },
-    {
-      "contentid": "2717492",
-      "contenttypeid": "12",
-      "title": "비녀랑 한복이랑",
-      "addr1": "세종특별자치시 조치원읍 안터길 107",
-      "mapx": 127.2872595047,
-      "mapy": 36.6297188509,
-      "lDongRegnCd": "36",
-      "lDongSignguCd": "110",
-      "lclsSystm1": "EX",
-      "lclsSystm2": "EX07",
-      "lclsSystm3": "EX070200",
-      "modifiedtime": "20261119160342"
     },
     {
       "contentid": "125981",
@@ -154,20 +196,6 @@
       "lclsSystm1": "VE",
       "lclsSystm2": "VE03",
       "lclsSystm3": "VE030500",
-      "modifiedtime": "20261111084802"
-    },
-    {
-      "contentid": "2461651",
-      "contenttypeid": "12",
-      "title": "우주측지관측센터",
-      "addr1": "세종특별자치시 세종동 산182 우주측지관측센터",
-      "mapx": 127.3028782117,
-      "mapy": 36.5228339968,
-      "lDongRegnCd": "36",
-      "lDongSignguCd": "110",
-      "lclsSystm1": "EX",
-      "lclsSystm2": "EX06",
-      "lclsSystm3": "EX061000",
       "modifiedtime": "20261111084802"
     },
     {
@@ -437,20 +465,6 @@
       "modifiedtime": "20261023161104"
     },
     {
-      "contentid": "2761431",
-      "contenttypeid": "12",
-      "title": "바람재쉼터",
-      "addr1": "세종특별자치시 금남면 영대리",
-      "mapx": 127.3247,
-      "mapy": 36.4476,
-      "lDongRegnCd": "36",
-      "lDongSignguCd": "110",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE03",
-      "lclsSystm3": "VE030100",
-      "modifiedtime": "20261023154840"
-    },
-    {
       "contentid": "2761645",
       "contenttypeid": "12",
       "title": "원수산MTB공원",
@@ -619,20 +633,6 @@
       "modifiedtime": "20260427085758"
     },
     {
-      "contentid": "1951651",
-      "contenttypeid": "12",
-      "title": "김종서 장군 묘",
-      "addr1": "세종특별자치시 장군면 대교리",
-      "mapx": 127.21584987164,
-      "mapy": 36.5225638182979,
-      "lDongRegnCd": "36",
-      "lDongSignguCd": "110",
-      "lclsSystm1": "HS",
-      "lclsSystm2": "HS01",
-      "lclsSystm3": "HS010800",
-      "modifiedtime": "20260313142340"
-    },
-    {
       "contentid": "2758638",
       "contenttypeid": "12",
       "title": "방축천 음악분수",
@@ -743,6 +743,20 @@
       "lclsSystm2": "EX07",
       "lclsSystm3": "EX070200",
       "modifiedtime": "20250626113310"
+    },
+    {
+      "contentid": "3082317",
+      "contenttypeid": "14",
+      "title": "국립어린이박물관",
+      "addr1": "세종특별자치시 어울누리로 130 (세종동)",
+      "mapx": 127.2733773286,
+      "mapy": 36.4898056769,
+      "lDongRegnCd": "36",
+      "lDongSignguCd": "110",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE07",
+      "lclsSystm3": "VE070100",
+      "modifiedtime": "20261210090633"
     },
     {
       "contentid": "2790505",
@@ -896,20 +910,6 @@
       "lclsSystm1": "VE",
       "lclsSystm2": "VE06",
       "lclsSystm3": "VE060100",
-      "modifiedtime": "20261111084802"
-    },
-    {
-      "contentid": "3082317",
-      "contenttypeid": "14",
-      "title": "국립어린이박물관",
-      "addr1": "세종특별자치시 어울누리로 130 (세종동)",
-      "mapx": 127.2733773286,
-      "mapy": 36.4898056769,
-      "lDongRegnCd": "36",
-      "lDongSignguCd": "110",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE07",
-      "lclsSystm3": "VE070100",
       "modifiedtime": "20261111084802"
     },
     {
@@ -1095,6 +1095,20 @@
       "modifiedtime": "20260728092952"
     },
     {
+      "contentid": "1849007",
+      "contenttypeid": "15",
+      "title": "세종한글축제",
+      "addr1": "세종특별자치시 다솜로 216 (세종동)",
+      "mapx": 127.2701840594,
+      "mapy": 36.498953453,
+      "lDongRegnCd": "36",
+      "lDongSignguCd": "110",
+      "lclsSystm1": "EV",
+      "lclsSystm2": "EV01",
+      "lclsSystm3": "EV010100",
+      "modifiedtime": "20261211101623"
+    },
+    {
       "contentid": "4137577",
       "contenttypeid": "15",
       "title": "2026 국민건강 리부트 마음건강 걷기대회",
@@ -1107,20 +1121,6 @@
       "lclsSystm2": "EV03",
       "lclsSystm3": "EV030400",
       "modifiedtime": "20261027184740"
-    },
-    {
-      "contentid": "1849007",
-      "contenttypeid": "15",
-      "title": "세종한글축제",
-      "addr1": "세종특별자치시 다솜로 216 (세종동)",
-      "mapx": 127.2701840594,
-      "mapy": 36.498953453,
-      "lDongRegnCd": "36",
-      "lDongSignguCd": "110",
-      "lclsSystm1": "EV",
-      "lclsSystm2": "EV01",
-      "lclsSystm3": "EV010100",
-      "modifiedtime": "20261006163828"
     },
     {
       "contentid": "4108258",

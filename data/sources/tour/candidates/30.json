@@ -1,7 +1,133 @@
 {
-  "fetchedAt": "2026-12-07T04:50:37.817+09:00",
+  "fetchedAt": "2026-12-14T04:50:53.200+09:00",
   "source": "TourAPI areaBasedList2",
   "candidates": [
+    {
+      "contentid": "3051657",
+      "contenttypeid": "12",
+      "title": "명상정원",
+      "addr1": "대전광역시 동구 추동",
+      "mapx": 127.486,
+      "mapy": 36.3795,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "110",
+      "lclsSystm1": "NA",
+      "lclsSystm2": "NA04",
+      "lclsSystm3": "NA040700",
+      "modifiedtime": "20261211140915"
+    },
+    {
+      "contentid": "1623995",
+      "contenttypeid": "12",
+      "title": "단재신채호선생생가지",
+      "addr1": "대전광역시 중구 단재로229번길 47",
+      "mapx": 127.4107974406,
+      "mapy": 36.2325688242,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "140",
+      "lclsSystm1": "HS",
+      "lclsSystm2": "HS01",
+      "lclsSystm3": "HS010500",
+      "modifiedtime": "20261211115713"
+    },
+    {
+      "contentid": "1622695",
+      "contenttypeid": "12",
+      "title": "이시직공정려각",
+      "addr1": "대전광역시 대덕구 송촌동",
+      "mapx": 127.4394717181,
+      "mapy": 36.3618704827,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "230",
+      "lclsSystm1": "HS",
+      "lclsSystm2": "HS01",
+      "lclsSystm3": "HS011200",
+      "modifiedtime": "20261211115603"
+    },
+    {
+      "contentid": "2913032",
+      "contenttypeid": "12",
+      "title": "금강로하스산호빛공원",
+      "addr1": "대전광역시 대덕구 석봉동",
+      "mapx": 127.4207931947,
+      "mapy": 36.4540757313,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "230",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE03",
+      "lclsSystm3": "VE030400",
+      "modifiedtime": "20261211112934"
+    },
+    {
+      "contentid": "126003",
+      "contenttypeid": "12",
+      "title": "국립대전현충원 보훈둘레길",
+      "addr1": "대전광역시 유성구 현충원로 251",
+      "mapx": 127.2985407638,
+      "mapy": 36.3621984765,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "200",
+      "lclsSystm1": "HS",
+      "lclsSystm2": "HS04",
+      "lclsSystm3": "HS040200",
+      "modifiedtime": "20261211104150"
+    },
+    {
+      "contentid": "250324",
+      "contenttypeid": "12",
+      "title": "수운교도솔천",
+      "addr1": "대전광역시 유성구 자운로245번길 80",
+      "mapx": 127.3395574795,
+      "mapy": 36.4198172827,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "200",
+      "lclsSystm1": "HS",
+      "lclsSystm2": "HS03",
+      "lclsSystm3": "HS030400",
+      "modifiedtime": "20261210090633"
+    },
+    {
+      "contentid": "2633904",
+      "contenttypeid": "12",
+      "title": "대청호 벚꽃길",
+      "addr1": "대전광역시 동구 신상동",
+      "mapx": 127.5043,
+      "mapy": 36.3665,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "110",
+      "lclsSystm1": "NA",
+      "lclsSystm2": "NA04",
+      "lclsSystm3": "NA040500",
+      "modifiedtime": "20261210090633"
+    },
+    {
+      "contentid": "3357384",
+      "contenttypeid": "12",
+      "title": "초지공원(대별수변공원)",
+      "addr1": "대전광역시 동구 대전로 97 (대별동)",
+      "mapx": 127.4628122968,
+      "mapy": 36.2768453875,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "110",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE03",
+      "lclsSystm3": "VE030100",
+      "modifiedtime": "20261210090633"
+    },
+    {
+      "contentid": "1623767",
+      "contenttypeid": "12",
+      "title": "사교루",
+      "addr1": "대전광역시 유성구 대덕대로556번길 104",
+      "mapx": 127.3805544801,
+      "mapy": 36.3858832074,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "200",
+      "lclsSystm1": "HS",
+      "lclsSystm2": "HS01",
+      "lclsSystm3": "HS011200",
+      "modifiedtime": "20261207142416"
+    },
     {
       "contentid": "125994",
       "contenttypeid": "12",
@@ -70,20 +196,6 @@
       "lclsSystm1": "VE",
       "lclsSystm2": "VE02",
       "lclsSystm3": "VE020100",
-      "modifiedtime": "20261124171000"
-    },
-    {
-      "contentid": "3051657",
-      "contenttypeid": "12",
-      "title": "명상정원",
-      "addr1": "대전광역시 동구 추동",
-      "mapx": 127.486,
-      "mapy": 36.3795,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "110",
-      "lclsSystm1": "NA",
-      "lclsSystm2": "NA04",
-      "lclsSystm3": "NA040700",
       "modifiedtime": "20261124171000"
     },
     {
@@ -169,20 +281,6 @@
       "lclsSystm2": "HS01",
       "lclsSystm3": "HS010500",
       "modifiedtime": "20261111084803"
-    },
-    {
-      "contentid": "126003",
-      "contenttypeid": "12",
-      "title": "국립대전현충원 보훈둘레길",
-      "addr1": "대전광역시 유성구 현충원로 251",
-      "mapx": 127.2985407638,
-      "mapy": 36.3621984765,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "200",
-      "lclsSystm1": "HS",
-      "lclsSystm2": "HS04",
-      "lclsSystm3": "HS040200",
-      "modifiedtime": "20261111084802"
     },
     {
       "contentid": "126838",
@@ -364,20 +462,6 @@
       "lclsSystm1": "VE",
       "lclsSystm2": "VE04",
       "lclsSystm3": "VE040100",
-      "modifiedtime": "20261111084802"
-    },
-    {
-      "contentid": "1623995",
-      "contenttypeid": "12",
-      "title": "단재신채호선생생가지",
-      "addr1": "대전광역시 중구 단재로229번길 47",
-      "mapx": 127.4107974406,
-      "mapy": 36.2325688242,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "140",
-      "lclsSystm1": "HS",
-      "lclsSystm2": "HS01",
-      "lclsSystm3": "HS010500",
       "modifiedtime": "20261111084802"
     },
     {
@@ -675,20 +759,6 @@
       "modifiedtime": "20261111084802"
     },
     {
-      "contentid": "2913032",
-      "contenttypeid": "12",
-      "title": "금강로하스산호빛공원",
-      "addr1": "대전광역시 대덕구 석봉동",
-      "mapx": 127.4207931947,
-      "mapy": 36.4540757313,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "230",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE03",
-      "lclsSystm3": "VE030400",
-      "modifiedtime": "20261111084802"
-    },
-    {
       "contentid": "2913058",
       "contenttypeid": "12",
       "title": "을미기공원",
@@ -715,20 +785,6 @@
       "lclsSystm2": "VE04",
       "lclsSystm3": "VE040100",
       "modifiedtime": "20261103153543"
-    },
-    {
-      "contentid": "1622695",
-      "contenttypeid": "12",
-      "title": "이시직공정려각",
-      "addr1": "대전광역시 대덕구 송촌동",
-      "mapx": 127.4394717181,
-      "mapy": 36.3618704827,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "230",
-      "lclsSystm1": "HS",
-      "lclsSystm2": "HS01",
-      "lclsSystm3": "HS011200",
-      "modifiedtime": "20261103152249"
     },
     {
       "contentid": "1622728",
@@ -827,20 +883,6 @@
       "lclsSystm2": "HS01",
       "lclsSystm3": "HS010900",
       "modifiedtime": "20261103140708"
-    },
-    {
-      "contentid": "1623767",
-      "contenttypeid": "12",
-      "title": "사교루",
-      "addr1": "대전광역시 유성구 대덕대로556번길 104",
-      "mapx": 127.3805544801,
-      "mapy": 36.3858832074,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "200",
-      "lclsSystm1": "HS",
-      "lclsSystm2": "HS01",
-      "lclsSystm3": "HS011200",
-      "modifiedtime": "20261103132757"
     },
     {
       "contentid": "2661814",
@@ -1037,20 +1079,6 @@
       "lclsSystm2": "EX03",
       "lclsSystm3": "EX030100",
       "modifiedtime": "20261026144352"
-    },
-    {
-      "contentid": "250324",
-      "contenttypeid": "12",
-      "title": "수운교도솔천",
-      "addr1": "대전광역시 유성구 자운로245번길 80",
-      "mapx": 127.3395574795,
-      "mapy": 36.4198172827,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "200",
-      "lclsSystm1": "HS",
-      "lclsSystm2": "HS03",
-      "lclsSystm3": "HS030400",
-      "modifiedtime": "20261026142601"
     },
     {
       "contentid": "298208",
@@ -1669,20 +1697,6 @@
       "modifiedtime": "20260406094239"
     },
     {
-      "contentid": "3357384",
-      "contenttypeid": "12",
-      "title": "초지공원 (대별수변공원)",
-      "addr1": "대전광역시 동구 대전로 97 (대별동)",
-      "mapx": 127.46281229682904,
-      "mapy": 36.27684538751924,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "110",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE03",
-      "lclsSystm3": "VE030100",
-      "modifiedtime": "20260402141828"
-    },
-    {
       "contentid": "3074319",
       "contenttypeid": "12",
       "title": "갈마공원",
@@ -1795,20 +1809,6 @@
       "modifiedtime": "20260311100340"
     },
     {
-      "contentid": "2633904",
-      "contenttypeid": "12",
-      "title": "대청호 벚꽃길",
-      "addr1": "대전광역시 동구 신상동",
-      "mapx": 127.5043,
-      "mapy": 36.3665,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "110",
-      "lclsSystm1": "NA",
-      "lclsSystm2": "NA04",
-      "lclsSystm3": "NA040500",
-      "modifiedtime": "20260309093631"
-    },
-    {
       "contentid": "2554222",
       "contenttypeid": "12",
       "title": "대전MBC",
@@ -1837,6 +1837,20 @@
       "modifiedtime": "20251117160330"
     },
     {
+      "contentid": "2758629",
+      "contenttypeid": "14",
+      "title": "대전아쿠아리움",
+      "addr1": "대전광역시 중구 보문산공원로 469 (대사동)",
+      "mapx": 127.4209972261,
+      "mapy": 36.3100574037,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "140",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE02",
+      "lclsSystm3": "VE020400",
+      "modifiedtime": "20261210090633"
+    },
+    {
       "contentid": "130258",
       "contenttypeid": "14",
       "title": "우송예술회관",
@@ -1848,7 +1862,35 @@
       "lclsSystm1": "VE",
       "lclsSystm2": "VE06",
       "lclsSystm3": "VE060100",
-      "modifiedtime": "20261204174644"
+      "modifiedtime": "20261209091417"
+    },
+    {
+      "contentid": "130553",
+      "contenttypeid": "14",
+      "title": "대전예술의전당",
+      "addr1": "대전광역시 서구 둔산대로 135",
+      "mapx": 127.3837491479,
+      "mapy": 36.3665550317,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "170",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE06",
+      "lclsSystm3": "VE060100",
+      "modifiedtime": "20261209091417"
+    },
+    {
+      "contentid": "3060760",
+      "contenttypeid": "14",
+      "title": "넥스페리움",
+      "addr1": "대전광역시 유성구 엑스포로 1 (도룡동)",
+      "mapx": 127.3820652355,
+      "mapy": 36.3751016803,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "200",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE07",
+      "lclsSystm3": "VE070300",
+      "modifiedtime": "20261207140428"
     },
     {
       "contentid": "130803",
@@ -2117,20 +2159,6 @@
       "modifiedtime": "20261111084802"
     },
     {
-      "contentid": "130553",
-      "contenttypeid": "14",
-      "title": "대전예술의전당",
-      "addr1": "대전광역시 서구 둔산대로 135",
-      "mapx": 127.3837491479,
-      "mapy": 36.3665550317,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "170",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE06",
-      "lclsSystm3": "VE060100",
-      "modifiedtime": "20261111084802"
-    },
-    {
       "contentid": "130760",
       "contenttypeid": "14",
       "title": "대전한밭도서관",
@@ -2327,20 +2355,6 @@
       "modifiedtime": "20261111084802"
     },
     {
-      "contentid": "2758629",
-      "contenttypeid": "14",
-      "title": "대전아쿠아리움",
-      "addr1": "대전광역시 중구 보문산공원로 469 (대사동)",
-      "mapx": 127.4209972261,
-      "mapy": 36.3100574037,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "140",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE02",
-      "lclsSystm3": "VE020400",
-      "modifiedtime": "20261111084802"
-    },
-    {
       "contentid": "2782788",
       "contenttypeid": "14",
       "title": "대전 엑스포 아쿠아리움",
@@ -2377,20 +2391,6 @@
       "mapy": 36.3224534002,
       "lDongRegnCd": "30",
       "lDongSignguCd": "140",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE07",
-      "lclsSystm3": "VE070300",
-      "modifiedtime": "20261111084802"
-    },
-    {
-      "contentid": "3060760",
-      "contenttypeid": "14",
-      "title": "넥스페리움",
-      "addr1": "대전광역시 유성구 엑스포로 1 (도룡동)",
-      "mapx": 127.3820652355,
-      "mapy": 36.3751016803,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "200",
       "lclsSystm1": "VE",
       "lclsSystm2": "VE07",
       "lclsSystm3": "VE070300",
@@ -2577,6 +2577,20 @@
       "lclsSystm2": "VE07",
       "lclsSystm3": "VE070100",
       "modifiedtime": "20250714113701"
+    },
+    {
+      "contentid": "3037314",
+      "contenttypeid": "28",
+      "title": "사정인라인스케이트장",
+      "addr1": "대전광역시 중구 사정공원로 160 (사정동)",
+      "mapx": 127.4065,
+      "mapy": 36.2977,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "140",
+      "lclsSystm1": "LS",
+      "lclsSystm2": "LS01",
+      "lclsSystm3": "LS010100",
+      "modifiedtime": "20261211133712"
     },
     {
       "contentid": "3336500",
@@ -2831,20 +2845,6 @@
       "modifiedtime": "20260730143451"
     },
     {
-      "contentid": "3037314",
-      "contenttypeid": "28",
-      "title": "사정인라인스케이트장",
-      "addr1": "대전광역시 중구 사정공원로 160 (사정동)",
-      "mapx": 127.4065,
-      "mapy": 36.2977,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "140",
-      "lclsSystm1": "LS",
-      "lclsSystm2": "LS01",
-      "lclsSystm3": "LS010100",
-      "modifiedtime": "20260410174851"
-    },
-    {
       "contentid": "3037265",
       "contenttypeid": "28",
       "title": "월평싸이클장",
@@ -2913,6 +2913,34 @@
       "lclsSystm2": "AC05",
       "lclsSystm3": "AC050100",
       "modifiedtime": "20251030154521"
+    },
+    {
+      "contentid": "4106719",
+      "contenttypeid": "15",
+      "title": "2026 달빛 음악공감",
+      "addr1": "대전광역시 서구 도안동로 246 (도안동)",
+      "mapx": 127.3515672497,
+      "mapy": 36.3266036648,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "170",
+      "lclsSystm1": "EV",
+      "lclsSystm2": "EV02",
+      "lclsSystm3": "EV020900",
+      "modifiedtime": "20261210141228"
+    },
+    {
+      "contentid": "3352431",
+      "contenttypeid": "15",
+      "title": "제8회 대전특수영상영화제",
+      "addr1": "대전광역시 서구 둔산대로 135 (만년동)",
+      "mapx": 127.3837588314,
+      "mapy": 36.3666138,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "170",
+      "lclsSystm1": "EV",
+      "lclsSystm2": "EV02",
+      "lclsSystm3": "EV020800",
+      "modifiedtime": "20261210095751"
     },
     {
       "contentid": "2915307",
@@ -3069,20 +3097,6 @@
       "modifiedtime": "20260903094320"
     },
     {
-      "contentid": "4106719",
-      "contenttypeid": "15",
-      "title": "2026 달빛 음악공감",
-      "addr1": "대전광역시 서구 도안동로 246 (도안동)",
-      "mapx": 127.3515672497,
-      "mapy": 36.3266036648,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "170",
-      "lclsSystm1": "EV",
-      "lclsSystm2": "EV02",
-      "lclsSystm3": "EV020900",
-      "modifiedtime": "20260902135458"
-    },
-    {
       "contentid": "2833003",
       "contenttypeid": "15",
       "title": "유성재즈&맥주페스타",
@@ -3095,20 +3109,6 @@
       "lclsSystm2": "EV01",
       "lclsSystm3": "EV010600",
       "modifiedtime": "20260824093545"
-    },
-    {
-      "contentid": "3352431",
-      "contenttypeid": "15",
-      "title": "제8회 대전특수영상영화제",
-      "addr1": "대전광역시 서구 둔산대로 135 (만년동)",
-      "mapx": 127.3837588314,
-      "mapy": 36.3666138,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "170",
-      "lclsSystm1": "EV",
-      "lclsSystm2": "EV02",
-      "lclsSystm3": "EV020800",
-      "modifiedtime": "20260819175024"
     },
     {
       "contentid": "4098134",
@@ -3167,6 +3167,34 @@
       "modifiedtime": "20260416102518"
     },
     {
+      "contentid": "2758341",
+      "contenttypeid": "38",
+      "title": "둔산꽃시장",
+      "addr1": "대전광역시 서구 둔산북로 22 (둔산동)",
+      "mapx": 127.3770699109,
+      "mapy": 36.3555685447,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "170",
+      "lclsSystm1": "SH",
+      "lclsSystm2": "SH06",
+      "lclsSystm3": "SH060200",
+      "modifiedtime": "20261211092156"
+    },
+    {
+      "contentid": "1128720",
+      "contenttypeid": "38",
+      "title": "신탄진장 (3, 8일)",
+      "addr1": "대전 대덕구 석봉동 417-1",
+      "mapx": 127.4267670535,
+      "mapy": 36.4498498434,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "230",
+      "lclsSystm1": "SH",
+      "lclsSystm2": "SH06",
+      "lclsSystm3": "SH060100",
+      "modifiedtime": "20261210090633"
+    },
+    {
       "contentid": "132259",
       "contenttypeid": "38",
       "title": "유성장",
@@ -3178,7 +3206,7 @@
       "lclsSystm1": "SH",
       "lclsSystm2": "SH06",
       "lclsSystm3": "SH060100",
-      "modifiedtime": "20261111084802"
+      "modifiedtime": "20261209091417"
     },
     {
       "contentid": "1128853",
@@ -3192,7 +3220,35 @@
       "lclsSystm1": "SH",
       "lclsSystm2": "SH06",
       "lclsSystm3": "SH060200",
-      "modifiedtime": "20261111084802"
+      "modifiedtime": "20261209091417"
+    },
+    {
+      "contentid": "2746192",
+      "contenttypeid": "38",
+      "title": "송강전통시장",
+      "addr1": "대전광역시 유성구 봉산로 17 (송강동)",
+      "mapx": 127.3873670294,
+      "mapy": 36.4351501659,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "200",
+      "lclsSystm1": "SH",
+      "lclsSystm2": "SH06",
+      "lclsSystm3": "SH060200",
+      "modifiedtime": "20261209091417"
+    },
+    {
+      "contentid": "2761477",
+      "contenttypeid": "38",
+      "title": "한민시장",
+      "addr1": "대전광역시 서구 가장로 94 (괴정동)",
+      "mapx": 127.384312634,
+      "mapy": 36.3345656129,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "170",
+      "lclsSystm1": "SH",
+      "lclsSystm2": "SH06",
+      "lclsSystm3": "SH060200",
+      "modifiedtime": "20261209091417"
     },
     {
       "contentid": "1309877",
@@ -3237,40 +3293,12 @@
       "modifiedtime": "20261111084802"
     },
     {
-      "contentid": "2746192",
-      "contenttypeid": "38",
-      "title": "송강전통시장",
-      "addr1": "대전광역시 유성구 봉산로 17 (송강동)",
-      "mapx": 127.3873670294,
-      "mapy": 36.4351501659,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "200",
-      "lclsSystm1": "SH",
-      "lclsSystm2": "SH06",
-      "lclsSystm3": "SH060200",
-      "modifiedtime": "20261111084802"
-    },
-    {
       "contentid": "2758334",
       "contenttypeid": "38",
       "title": "도마큰시장",
       "addr1": "대전광역시 서구 도마4길 69 (도마동)",
       "mapx": 127.3819534646,
       "mapy": 36.3165665599,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "170",
-      "lclsSystm1": "SH",
-      "lclsSystm2": "SH06",
-      "lclsSystm3": "SH060200",
-      "modifiedtime": "20261111084802"
-    },
-    {
-      "contentid": "2761477",
-      "contenttypeid": "38",
-      "title": "한민시장",
-      "addr1": "대전광역시 서구 가장로 106 (가장동, 삼성 래미안아파트)",
-      "mapx": 127.3842583092,
-      "mapy": 36.3345116681,
       "lDongRegnCd": "30",
       "lDongSignguCd": "170",
       "lclsSystm1": "SH",
@@ -3291,34 +3319,6 @@
       "lclsSystm2": "SH06",
       "lclsSystm3": "SH060200",
       "modifiedtime": "20261103140732"
-    },
-    {
-      "contentid": "2758341",
-      "contenttypeid": "38",
-      "title": "둔산꽃시장",
-      "addr1": "대전광역시 서구 둔산북로 22 (둔산동)",
-      "mapx": 127.3770699109,
-      "mapy": 36.3555685447,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "170",
-      "lclsSystm1": "SH",
-      "lclsSystm2": "SH06",
-      "lclsSystm3": "SH060200",
-      "modifiedtime": "20261028154410"
-    },
-    {
-      "contentid": "1128720",
-      "contenttypeid": "38",
-      "title": "신탄진장 (3, 8일)",
-      "addr1": "대전 대덕구 석봉동 417-1",
-      "mapx": 127.4267670535,
-      "mapy": 36.4498498434,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "230",
-      "lclsSystm1": "SH",
-      "lclsSystm2": "SH06",
-      "lclsSystm3": "SH060100",
-      "modifiedtime": "20261019175012"
     },
     {
       "contentid": "1434477",

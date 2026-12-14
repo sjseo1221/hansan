@@ -3093,3 +3093,8 @@
 {"at":"2026-12-15T05:24:00.866+09:00","source":"naver_trend","placeId":"kto-2758125","code":"EMPTY","message":"요청 실패"}
 {"at":"2026-12-15T05:24:00.866+09:00","source":"naver_trend","placeId":"kto-2761662","code":"EMPTY","message":"요청 실패"}
 {"at":"2026-12-15T05:24:00.866+09:00","source":"naver_trend","placeId":"kto-2769492","code":"EMPTY","message":"요청 실패"}
+{"at":"2026-12-15T05:41:00.011+09:00","source":"tour_operation","placeId":"kto-125687","code":"EMPTY","message":"요청 실패"}
+{"at":"2026-12-15T05:41:00.011+09:00","source":"tour_hub","signguCd":"28110","code":"EMPTY","message":"빈 응답"}
+{"at":"2026-12-15T05:41:00.011+09:00","source":"tour_hub","signguCd":"28140","code":"EMPTY","message":"빈 응답"}
+{"at":"2026-12-15T05:41:00.011+09:00","source":"tour_hub","signguCd":"28260","code":"EMPTY","message":"빈 응답"}
+{"at":"2026-12-15T05:41:00.011+09:00","source":"tour_hub","signguCd":"41590","code":"EMPTY","message":"빈 응답"}

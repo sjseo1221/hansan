@@ -24,23 +24,23 @@
     "skippedBudget": 0
   },
   "reviews": {
-    "needed": 957,
+    "needed": 955,
     "reused": 3,
     "fewPosts": 0,
     "judged": 0,
-    "failed": 300,
-    "skipped": 654
+    "failed": 0,
+    "skipped": 952
   },
   "known": {
-    "needed": 956,
-    "reused": 931,
+    "needed": 954,
+    "reused": 927,
     "noOverview": 0,
     "generated": 0,
     "empty": 0,
-    "failed": 25,
+    "failed": 27,
     "skippedBudget": 0
   },
   "failures": {
-    "HTTP_429": 325
+    "HTTP_429": 27
   }
 }

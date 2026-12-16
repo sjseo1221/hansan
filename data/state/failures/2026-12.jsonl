@@ -3641,3 +3641,5 @@
 {"at":"2026-12-17T05:41:06.386+09:00","source":"tour_hub","signguCd":"28140","code":"EMPTY","message":"빈 응답"}
 {"at":"2026-12-17T05:41:06.386+09:00","source":"tour_hub","signguCd":"28260","code":"EMPTY","message":"빈 응답"}
 {"at":"2026-12-17T05:41:06.386+09:00","source":"tour_hub","signguCd":"41590","code":"EMPTY","message":"빈 응답"}
+{"at":"2026-12-17T06:18:00.056+09:00","source":"seoul_citydata","areaCd":"POI087","code":"INFO-000","message":"정상 처리되었습니다."}
+{"at":"2026-12-17T06:18:00.056+09:00","source":"seoul_citydata","areaCd":"POI088","code":"INFO-000","message":"정상 처리되었습니다."}

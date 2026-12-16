@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "places": {
     "total": 3748,
     "visible": 3689,
@@ -10,7 +10,7 @@
     "cnctrLinked": 3689,
     "forecastToday": 3689,
     "forecastStale": 0,
-    "forecastFlat": 26,
+    "forecastFlat": 25,
     "trendWeekly": 2600,
     "trendBackfill": 3633,
     "blog": 3689,
@@ -21,7 +21,7 @@
     "ggLinkedDong": 598,
     "operation": 3687,
     "operationCautionToday": 394,
-    "closedToday": 24
+    "closedToday": 12
   },
   "scores": {
     "popularity": 3633,
@@ -45,17 +45,6 @@
     "street_market"
   ],
   "typesByDate": {
-    "2026-12-16": {
-      "famous_spot": 348,
-      "moderate_hotspot": 203,
-      "timing_game": 17,
-      "early_hotspot": 14,
-      "time_slot": 6,
-      "hidden_classic": 86,
-      "hidden_classic_candidates": 1,
-      "insufficient_any": 2479,
-      "recommended": 582
-    },
     "2026-12-17": {
       "famous_spot": 345,
       "moderate_hotspot": 213,
@@ -125,13 +114,13 @@
     "2026-12-23": {
       "famous_spot": 337,
       "moderate_hotspot": 237,
-      "timing_game": 19,
+      "timing_game": 11,
       "early_hotspot": 14,
       "time_slot": 6,
       "hidden_classic": 80,
       "hidden_classic_candidates": 0,
       "insufficient_any": 2479,
-      "recommended": 587
+      "recommended": 583
     },
     "2026-12-24": {
       "famous_spot": 334,
@@ -198,6 +187,17 @@
       "hidden_classic_candidates": 1,
       "insufficient_any": 2435,
       "recommended": 636
+    },
+    "2026-12-30": {
+      "famous_spot": 330,
+      "moderate_hotspot": 328,
+      "timing_game": 14,
+      "early_hotspot": 13,
+      "time_slot": 6,
+      "hidden_classic": 72,
+      "hidden_classic_candidates": 1,
+      "insufficient_any": 2479,
+      "recommended": 625
     }
   }
 }

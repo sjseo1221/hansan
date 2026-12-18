@@ -25,11 +25,11 @@
   },
   "reviews": {
     "needed": 981,
-    "reused": 0,
-    "fewPosts": 1,
+    "reused": 1,
+    "fewPosts": 0,
     "judged": 0,
-    "failed": 299,
-    "skipped": 681
+    "failed": 0,
+    "skipped": 980
   },
   "known": {
     "needed": 980,
@@ -41,6 +41,6 @@
     "skippedBudget": 0
   },
   "failures": {
-    "HTTP_429": 341
+    "HTTP_429": 42
   }
 }

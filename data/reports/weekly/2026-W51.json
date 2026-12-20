@@ -1,0 +1,154 @@
+{
+  "week": "2026-W51",
+  "days": [
+    "2026-12-14",
+    "2026-12-20"
+  ],
+  "accuracy": {
+    "recommendedHigh": 2057,
+    "evaluable": 27,
+    "excluded": 2030,
+    "quiet": 19,
+    "rate": 70.4
+  },
+  "types": {
+    "moderate_hotspot": 997,
+    "famous_spot": 2001,
+    "hidden_classic": 448,
+    "timing_game": 943,
+    "early_hotspot": 77,
+    "time_slot": 37
+  },
+  "recLogDays": 7,
+  "failures": {
+    "seoul_citydata INFO-000": 135,
+    "tour_hub EMPTY": 24,
+    "naver_trend EMPTY": 1198,
+    "naver_trend HTTP_400": 4,
+    "seoul_citydata TimeoutError": 36,
+    "seoul_citydata TypeError": 3,
+    "seoul_citydata UNPARSEABLE": 13,
+    "tour_operation EMPTY": 2,
+    "cnctr NET_UND_ERR_CONNECT_TIMEOUT": 30,
+    "naver_blog HTTP_400": 1,
+    "aux_visitors NET_UND_ERR_CONNECT_TIMEOUT": 1,
+    "aux_events NET_UND_ERR_CONNECT_TIMEOUT": 1,
+    "aux_holidays NET_UND_ERR_CONNECT_TIMEOUT": 1
+  },
+  "usage": [
+    {
+      "service": "tour",
+      "per": "day",
+      "used": 606,
+      "limit": 1000,
+      "pct": 60.6,
+      "warn": false,
+      "note": "TourAPI KorService2 개발계정 — 기능 합산으로 보임"
+    },
+    {
+      "service": "cnctr",
+      "per": "day",
+      "used": 150,
+      "limit": 1000,
+      "pct": 15,
+      "warn": false
+    },
+    {
+      "service": "datalab",
+      "per": "day",
+      "used": 1,
+      "limit": 1000,
+      "pct": 0.1,
+      "warn": false
+    },
+    {
+      "service": "kma",
+      "per": "day",
+      "used": 135,
+      "limit": 10000,
+      "pct": 1.4,
+      "warn": false
+    },
+    {
+      "service": "kasi",
+      "per": "day",
+      "used": 3,
+      "limit": 10000,
+      "pct": 0,
+      "warn": false
+    },
+    {
+      "service": "tour_hub",
+      "per": "day",
+      "used": 4,
+      "limit": 1000,
+      "pct": 0.4,
+      "warn": false,
+      "note": "관광공사 기초지자체 중심 관광지 개발계정"
+    },
+    {
+      "service": "seoul_citydata",
+      "per": "day",
+      "used": 2923,
+      "limit": 3000,
+      "pct": 97.4,
+      "warn": true,
+      "note": "미등록 키 한도 미확인 — 우리 상한을 한도로 본다"
+    },
+    {
+      "service": "naver_search",
+      "per": "day",
+      "used": 1568,
+      "limit": 25000,
+      "pct": 6.3,
+      "warn": false,
+      "note": "API HUB 정오표 25,000/일(월 775,000 과 상충 — 보수적으로)"
+    },
+    {
+      "service": "naver_trend",
+      "per": "month",
+      "used": 1597,
+      "limit": 50000,
+      "pct": 3.2,
+      "warn": false
+    }
+  ],
+  "openai": {
+    "generationWeekUsd": 0.4086,
+    "generationMonthUsd": 3.9233,
+    "chatMonthUsd": 0,
+    "budgetUsd": 20
+  },
+  "visits": {
+    "visit": 0,
+    "detail": 0,
+    "chat": 0
+  },
+  "actionsMinutes": 501,
+  "coverage": {
+    "places": {
+      "total": 3749,
+      "visible": 3688,
+      "hidden": 2,
+      "stale": 61
+    },
+    "sources": {
+      "cnctrLinked": 3688,
+      "forecastToday": 3688,
+      "forecastStale": 0,
+      "forecastFlat": 23,
+      "trendWeekly": 2599,
+      "trendBackfill": 3631,
+      "blog": 3687,
+      "seoulLinked": 32,
+      "seoulPatterns": 121,
+      "ggLinked": 617,
+      "navRanked": 1745,
+      "ggLinkedDong": 598,
+      "operation": 3686,
+      "operationCautionToday": 395,
+      "closedToday": 564
+    }
+  },
+  "complete": true
+}

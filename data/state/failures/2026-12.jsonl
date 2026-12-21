@@ -3973,3 +3973,6 @@
 {"at":"2026-12-21T08:18:06.042+09:00","source":"seoul_citydata","areaCd":"POI011","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
 {"at":"2026-12-21T08:18:06.042+09:00","source":"seoul_citydata","areaCd":"POI012","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
 {"at":"2026-12-21T08:18:06.042+09:00","source":"seoul_citydata","areaCd":"POI013","code":"TypeError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-21T11:17:59.835+09:00","source":"seoul_citydata","areaCd":"POI102","code":"INFO-000","message":"정상 처리되었습니다."}
+{"at":"2026-12-21T11:17:59.835+09:00","source":"seoul_citydata","areaCd":"POI104","code":"INFO-000","message":"정상 처리되었습니다."}
+{"at":"2026-12-21T11:17:59.835+09:00","source":"seoul_citydata","areaCd":"POI103","code":"INFO-000","message":"정상 처리되었습니다."}

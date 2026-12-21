@@ -4048,3 +4048,6 @@
 {"at":"2026-12-22T05:24:05.730+09:00","source":"naver_trend","placeId":"kto-2673478","code":"EMPTY","message":"요청 실패"}
 {"at":"2026-12-22T05:24:05.730+09:00","source":"naver_trend","placeId":"kto-2718059","code":"EMPTY","message":"요청 실패"}
 {"at":"2026-12-22T05:24:05.730+09:00","source":"naver_trend","placeId":"kto-2731193","code":"EMPTY","message":"요청 실패"}
+{"at":"2026-12-22T05:41:08.317+09:00","source":"aux_visitors","code":"NET_UND_ERR_CONNECT_TIMEOUT","message":"요청 실패"}
+{"at":"2026-12-22T05:41:08.317+09:00","source":"aux_events","code":"NET_UND_ERR_CONNECT_TIMEOUT","message":"요청 실패"}
+{"at":"2026-12-22T05:41:08.317+09:00","source":"aux_holidays","code":"NET_UND_ERR_CONNECT_TIMEOUT","message":"요청 실패"}

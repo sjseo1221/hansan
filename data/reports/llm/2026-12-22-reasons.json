@@ -3,25 +3,25 @@
   "model": "gpt-6-luna",
   "run": {
     "calls": 1504,
-    "inputTokens": 1700083,
+    "inputTokens": 1689803,
     "cachedTokens": 0,
-    "outputTokens": 70317,
-    "costUsd": 0.2052
+    "outputTokens": 64428,
+    "costUsd": 0.2012
   },
   "month": {
-    "calls": 29223,
-    "inputTokens": 36104345,
+    "calls": 30729,
+    "inputTokens": 37795338,
     "cachedTokens": 8285,
-    "outputTokens": 1512256,
-    "costUsd": 4.3658
+    "outputTokens": 1576759,
+    "costUsd": 4.5672
   },
   "reasons": {
     "needed": 8675,
-    "reused": 3588,
+    "reused": 5087,
     "generated": 1504,
     "invalid": 0,
     "failed": 0,
-    "skippedBudget": 3583
+    "skippedBudget": 2084
   },
   "reviews": {
     "needed": 0,

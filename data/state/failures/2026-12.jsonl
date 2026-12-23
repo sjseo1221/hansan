@@ -4175,3 +4175,5 @@
 {"at":"2026-12-23T08:18:02.223+09:00","source":"seoul_citydata","areaCd":"POI026","code":"INFO-000","message":"정상 처리되었습니다."}
 {"at":"2026-12-23T18:18:02.740+09:00","source":"seoul_citydata","areaCd":"POI038","code":"INFO-000","message":"정상 처리되었습니다."}
 {"at":"2026-12-23T18:18:02.740+09:00","source":"seoul_citydata","areaCd":"POI039","code":"INFO-000","message":"정상 처리되었습니다."}
+{"at":"2026-12-23T21:18:04.511+09:00","source":"seoul_citydata","areaCd":"POI125","code":"INFO-000","message":"정상 처리되었습니다."}
+{"at":"2026-12-23T21:18:04.511+09:00","source":"seoul_citydata","areaCd":"POI124","code":"INFO-000","message":"정상 처리되었습니다."}

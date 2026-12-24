@@ -4692,3 +4692,6 @@
 {"at":"2026-12-24T05:24:07.784+09:00","source":"naver_trend","placeId":"kto-2757395","code":"EMPTY","message":"요청 실패"}
 {"at":"2026-12-24T05:24:07.784+09:00","source":"naver_trend","placeId":"kto-2757697","code":"EMPTY","message":"요청 실패"}
 {"at":"2026-12-24T12:18:03.671+09:00","source":"seoul_citydata","areaCd":"POI036","code":"INFO-000","message":"정상 처리되었습니다."}
+{"at":"2026-12-24T16:18:05.200+09:00","source":"seoul_citydata","areaCd":"POI130","code":"INFO-000","message":"정상 처리되었습니다."}
+{"at":"2026-12-24T16:18:05.200+09:00","source":"seoul_citydata","areaCd":"POI129","code":"INFO-000","message":"정상 처리되었습니다."}
+{"at":"2026-12-24T16:18:05.200+09:00","source":"seoul_citydata","areaCd":"POI131","code":"INFO-000","message":"정상 처리되었습니다."}

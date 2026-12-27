@@ -5099,3 +5099,16 @@
 {"at":"2026-12-28T05:41:09.485+09:00","source":"aux_visitors","code":"NET_UND_ERR_CONNECT_TIMEOUT","message":"요청 실패"}
 {"at":"2026-12-28T05:41:09.485+09:00","source":"aux_events","code":"NET_UND_ERR_CONNECT_TIMEOUT","message":"요청 실패"}
 {"at":"2026-12-28T05:41:09.485+09:00","source":"aux_holidays","code":"NET_UND_ERR_CONNECT_TIMEOUT","message":"요청 실패"}
+{"at":"2026-12-28T07:17:51.701+09:00","source":"seoul_citydata","areaCd":"POI114","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T07:17:51.701+09:00","source":"seoul_citydata","areaCd":"POI115","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T07:17:51.701+09:00","source":"seoul_citydata","areaCd":"POI116","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T07:17:51.701+09:00","source":"seoul_citydata","areaCd":"POI117","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T07:17:51.701+09:00","source":"seoul_citydata","areaCd":"POI118","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T07:17:51.701+09:00","source":"seoul_citydata","areaCd":"POI119","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T07:17:51.701+09:00","source":"seoul_citydata","areaCd":"POI120","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T07:17:51.701+09:00","source":"seoul_citydata","areaCd":"POI121","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T07:17:51.701+09:00","source":"seoul_citydata","areaCd":"POI122","code":"TypeError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T07:17:51.701+09:00","source":"seoul_citydata","areaCd":"POI123","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T07:17:51.701+09:00","source":"seoul_citydata","areaCd":"POI124","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T07:17:51.701+09:00","source":"seoul_citydata","areaCd":"POI125","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T07:17:51.701+09:00","source":"seoul_citydata","areaCd":"POI126","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}

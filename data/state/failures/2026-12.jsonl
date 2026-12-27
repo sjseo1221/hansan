@@ -5096,3 +5096,6 @@
 {"at":"2026-12-28T05:23:48.014+09:00","source":"naver_trend","placeId":"kto-125598","code":"EMPTY","message":"요청 실패"}
 {"at":"2026-12-28T05:23:48.014+09:00","source":"naver_trend","placeId":"kto-125618","code":"EMPTY","message":"요청 실패"}
 {"at":"2026-12-28T05:23:48.014+09:00","source":"naver_trend","placeId":"kto-125619","code":"EMPTY","message":"요청 실패"}
+{"at":"2026-12-28T05:41:09.485+09:00","source":"aux_visitors","code":"NET_UND_ERR_CONNECT_TIMEOUT","message":"요청 실패"}
+{"at":"2026-12-28T05:41:09.485+09:00","source":"aux_events","code":"NET_UND_ERR_CONNECT_TIMEOUT","message":"요청 실패"}
+{"at":"2026-12-28T05:41:09.485+09:00","source":"aux_holidays","code":"NET_UND_ERR_CONNECT_TIMEOUT","message":"요청 실패"}

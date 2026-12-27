@@ -4880,3 +4880,16 @@
 {"at":"2026-12-27T06:17:57.347+09:00","source":"seoul_citydata","areaCd":"POI110","code":"INFO-000","message":"정상 처리되었습니다."}
 {"at":"2026-12-27T06:17:57.347+09:00","source":"seoul_citydata","areaCd":"POI111","code":"INFO-000","message":"정상 처리되었습니다."}
 {"at":"2026-12-27T19:18:03.476+09:00","source":"seoul_citydata","areaCd":"POI035","code":"INFO-000","message":"정상 처리되었습니다."}
+{"at":"2026-12-28T02:17:57.652+09:00","source":"seoul_citydata","areaCd":"POI114","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T02:17:57.652+09:00","source":"seoul_citydata","areaCd":"POI115","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T02:17:57.652+09:00","source":"seoul_citydata","areaCd":"POI116","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T02:17:57.652+09:00","source":"seoul_citydata","areaCd":"POI117","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T02:17:57.652+09:00","source":"seoul_citydata","areaCd":"POI118","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T02:17:57.652+09:00","source":"seoul_citydata","areaCd":"POI119","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T02:17:57.652+09:00","source":"seoul_citydata","areaCd":"POI120","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T02:17:57.652+09:00","source":"seoul_citydata","areaCd":"POI121","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T02:17:57.652+09:00","source":"seoul_citydata","areaCd":"POI122","code":"TypeError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T02:17:57.652+09:00","source":"seoul_citydata","areaCd":"POI123","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T02:17:57.652+09:00","source":"seoul_citydata","areaCd":"POI124","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T02:17:57.652+09:00","source":"seoul_citydata","areaCd":"POI125","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}
+{"at":"2026-12-28T02:17:57.652+09:00","source":"seoul_citydata","areaCd":"POI126","code":"TimeoutError","message":"요청 실패 또는 시간 초과"}

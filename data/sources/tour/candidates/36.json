@@ -1,21 +1,7 @@
 {
-  "fetchedAt": "2026-12-21T05:20:24.634+09:00",
+  "fetchedAt": "2026-12-28T04:50:55.011+09:00",
   "source": "TourAPI areaBasedList2",
   "candidates": [
-    {
-      "contentid": "128876",
-      "contenttypeid": "12",
-      "title": "영평사",
-      "addr1": "세종특별자치시 장군면 영평사길 124",
-      "mapx": 127.2278340308,
-      "mapy": 36.473632778,
-      "lDongRegnCd": "36",
-      "lDongSignguCd": "110",
-      "lclsSystm1": "HS",
-      "lclsSystm2": "HS03",
-      "lclsSystm3": "HS030100",
-      "modifiedtime": "20261218165820"
-    },
     {
       "contentid": "1946955",
       "contenttypeid": "12",
@@ -28,6 +14,20 @@
       "lclsSystm1": "VE",
       "lclsSystm2": "VE03",
       "lclsSystm3": "VE030500",
+      "modifiedtime": "20261221092718"
+    },
+    {
+      "contentid": "128876",
+      "contenttypeid": "12",
+      "title": "영평사",
+      "addr1": "세종특별자치시 장군면 영평사길 124",
+      "mapx": 127.2278340308,
+      "mapy": 36.473632778,
+      "lDongRegnCd": "36",
+      "lDongSignguCd": "110",
+      "lclsSystm1": "HS",
+      "lclsSystm2": "HS03",
+      "lclsSystm3": "HS030100",
       "modifiedtime": "20261218165820"
     },
     {
@@ -745,6 +745,20 @@
       "modifiedtime": "20250626113310"
     },
     {
+      "contentid": "2758549",
+      "contenttypeid": "14",
+      "title": "소피아갤러리",
+      "addr1": "세종특별자치시 금남면 도남2길 50-5",
+      "mapx": 127.2393459081,
+      "mapy": 36.438086208,
+      "lDongRegnCd": "36",
+      "lDongSignguCd": "110",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE07",
+      "lclsSystm3": "VE070600",
+      "modifiedtime": "20261222150823"
+    },
+    {
       "contentid": "1755029",
       "contenttypeid": "14",
       "title": "세종문화예술회관",
@@ -967,20 +981,6 @@
       "lclsSystm2": "VE07",
       "lclsSystm3": "VE070100",
       "modifiedtime": "20260313141114"
-    },
-    {
-      "contentid": "2758549",
-      "contenttypeid": "14",
-      "title": "소피아갤러리",
-      "addr1": "세종특별자치시 금남면 도남2길 50-5",
-      "mapx": 127.2393620249,
-      "mapy": 36.4381335591,
-      "lDongRegnCd": "36",
-      "lDongSignguCd": "110",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE07",
-      "lclsSystm3": "VE070600",
-      "modifiedtime": "20250520213645"
     },
     {
       "contentid": "2758508",

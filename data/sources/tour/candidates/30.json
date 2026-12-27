@@ -1,7 +1,49 @@
 {
-  "fetchedAt": "2026-12-21T05:20:24.634+09:00",
+  "fetchedAt": "2026-12-28T04:50:55.011+09:00",
   "source": "TourAPI areaBasedList2",
   "candidates": [
+    {
+      "contentid": "1125480",
+      "contenttypeid": "12",
+      "title": "상소동 산림욕장",
+      "addr1": "대전광역시 동구 상소동 산 1-1",
+      "mapx": 127.4690959598,
+      "mapy": 36.2314332735,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "110",
+      "lclsSystm1": "NA",
+      "lclsSystm2": "NA04",
+      "lclsSystm3": "NA040600",
+      "modifiedtime": "20261226013002"
+    },
+    {
+      "contentid": "127641",
+      "contenttypeid": "12",
+      "title": "대전오월드",
+      "addr1": "대전광역시 중구 사정공원로 70",
+      "mapx": 127.4001108604,
+      "mapy": 36.2872648473,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "140",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE02",
+      "lclsSystm3": "VE020100",
+      "modifiedtime": "20261224131620"
+    },
+    {
+      "contentid": "3074307",
+      "contenttypeid": "12",
+      "title": "둔산대공원",
+      "addr1": "대전광역시 서구 둔산대로 181 (만년동)",
+      "mapx": 127.3893828886,
+      "mapy": 36.3663412716,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "170",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE02",
+      "lclsSystm3": "VE020100",
+      "modifiedtime": "20261221133643"
+    },
     {
       "contentid": "2766470",
       "contenttypeid": "12",
@@ -392,20 +434,6 @@
       "lclsSystm1": "NA",
       "lclsSystm2": "NA04",
       "lclsSystm3": "NA040500",
-      "modifiedtime": "20261218150640"
-    },
-    {
-      "contentid": "127641",
-      "contenttypeid": "12",
-      "title": "대전오월드",
-      "addr1": "대전광역시 중구 사정공원로 70",
-      "mapx": 127.4001108604,
-      "mapy": 36.2872648473,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "140",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE02",
-      "lclsSystm3": "VE020100",
       "modifiedtime": "20261218150640"
     },
     {
@@ -1753,20 +1781,6 @@
       "modifiedtime": "20260330112415"
     },
     {
-      "contentid": "3074307",
-      "contenttypeid": "12",
-      "title": "둔산대공원",
-      "addr1": "대전광역시 서구 둔산대로 181 (만년동)",
-      "mapx": 127.3893828886063,
-      "mapy": 36.36634127163829,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "170",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE02",
-      "lclsSystm3": "VE020100",
-      "modifiedtime": "20260330112055"
-    },
-    {
       "contentid": "3435502",
       "contenttypeid": "12",
       "title": "펫터테인먼트",
@@ -1823,18 +1837,60 @@
       "modifiedtime": "20260311100340"
     },
     {
-      "contentid": "1125480",
-      "contenttypeid": "12",
-      "title": "상소동 산림욕장",
-      "addr1": "대전광역시 동구 상소동 산 1-1",
-      "mapx": 127.4710996743,
-      "mapy": 36.2313640959,
+      "contentid": "130803",
+      "contenttypeid": "14",
+      "title": "대전학생교육문화원",
+      "addr1": "대전광역시 중구 동서대로 1360",
+      "mapx": 127.4102365201,
+      "mapy": 36.3293127577,
       "lDongRegnCd": "30",
-      "lDongSignguCd": "110",
-      "lclsSystm1": "NA",
-      "lclsSystm2": "NA04",
-      "lclsSystm3": "NA040600",
-      "modifiedtime": "20251117160330"
+      "lDongSignguCd": "140",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE09",
+      "lclsSystm3": "VE090300",
+      "modifiedtime": "20261222173600"
+    },
+    {
+      "contentid": "4288002",
+      "contenttypeid": "14",
+      "title": "대전테미문학관",
+      "addr1": "대전광역시 중구 보문로199번길 37-1 (대흥동)",
+      "mapx": 127.4223656949,
+      "mapy": 36.3196647381,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "140",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE07",
+      "lclsSystm3": "VE070100",
+      "modifiedtime": "20261221213613"
+    },
+    {
+      "contentid": "1907589",
+      "contenttypeid": "14",
+      "title": "대전시립박물관",
+      "addr1": "대전광역시 유성구 도안대로 398 (상대동)",
+      "mapx": 127.3353400863,
+      "mapy": 36.3368590278,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "200",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE07",
+      "lclsSystm3": "VE070100",
+      "modifiedtime": "20261221133316"
+    },
+    {
+      "contentid": "2782788",
+      "contenttypeid": "14",
+      "title": "대전 엑스포 아쿠아리움",
+      "addr1": "대전광역시 유성구 엑스포로 1",
+      "mapx": 127.3820296339,
+      "mapy": 36.3751095285,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "200",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE02",
+      "lclsSystm3": "VE020400",
+      "modifiedtime": "20261221013003"
     },
     {
       "contentid": "3060760",
@@ -2103,20 +2159,6 @@
       "modifiedtime": "20261218162100"
     },
     {
-      "contentid": "130803",
-      "contenttypeid": "14",
-      "title": "대전학생교육문화원",
-      "addr1": "대전광역시 중구 동서대로 1360",
-      "mapx": 127.4102365201,
-      "mapy": 36.3293127577,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "140",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE09",
-      "lclsSystm3": "VE090300",
-      "modifiedtime": "20261218162100"
-    },
-    {
       "contentid": "130804",
       "contenttypeid": "14",
       "title": "유성도서관",
@@ -2369,20 +2411,6 @@
       "modifiedtime": "20261218142940"
     },
     {
-      "contentid": "1907589",
-      "contenttypeid": "14",
-      "title": "대전시립박물관",
-      "addr1": "대전광역시 유성구 도안대로 398 (상대동)",
-      "mapx": 127.3353400863,
-      "mapy": 36.3368590278,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "200",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE07",
-      "lclsSystm3": "VE070100",
-      "modifiedtime": "20261218142940"
-    },
-    {
       "contentid": "2733503",
       "contenttypeid": "14",
       "title": "대전문학관",
@@ -2481,20 +2509,6 @@
       "modifiedtime": "20261218135320"
     },
     {
-      "contentid": "2782788",
-      "contenttypeid": "14",
-      "title": "대전 엑스포 아쿠아리움",
-      "addr1": "대전광역시 유성구 엑스포로 1",
-      "mapx": 127.3820296339,
-      "mapy": 36.3751095285,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "200",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE02",
-      "lclsSystm3": "VE020400",
-      "modifiedtime": "20261217191240"
-    },
-    {
       "contentid": "130069",
       "contenttypeid": "14",
       "title": "카이스트 강당·노천극장",
@@ -2579,6 +2593,34 @@
       "modifiedtime": "20260304100426"
     },
     {
+      "contentid": "131566",
+      "contenttypeid": "28",
+      "title": "사이언스대덕골프장",
+      "addr1": "대전광역시 유성구 유성대로1689번길 69",
+      "mapx": 127.3931861256,
+      "mapy": 36.4032980073,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "200",
+      "lclsSystm1": "LS",
+      "lclsSystm2": "LS01",
+      "lclsSystm3": "LS010400",
+      "modifiedtime": "20261223161651"
+    },
+    {
+      "contentid": "131720",
+      "contenttypeid": "28",
+      "title": "대전월드컵경기장",
+      "addr1": "대전광역시 유성구 월드컵대로 32",
+      "mapx": 127.325096472,
+      "mapy": 36.365148596,
+      "lDongRegnCd": "30",
+      "lDongSignguCd": "200",
+      "lclsSystm1": "VE",
+      "lclsSystm2": "VE10",
+      "lclsSystm3": "VE100100",
+      "modifiedtime": "20261223155241"
+    },
+    {
       "contentid": "131149",
       "contenttypeid": "28",
       "title": "대전근로자종합복지회관",
@@ -2605,20 +2647,6 @@
       "lclsSystm2": "LS01",
       "lclsSystm3": "LS011900",
       "modifiedtime": "20261218162100"
-    },
-    {
-      "contentid": "131720",
-      "contenttypeid": "28",
-      "title": "대전월드컵경기장",
-      "addr1": "대전광역시 유성구 월드컵대로 32",
-      "mapx": 127.325096472,
-      "mapy": 36.365148596,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "200",
-      "lclsSystm1": "VE",
-      "lclsSystm2": "VE10",
-      "lclsSystm3": "VE100100",
-      "modifiedtime": "20261218154340"
     },
     {
       "contentid": "1907688",
@@ -2885,20 +2913,6 @@
       "lclsSystm2": "VE10",
       "lclsSystm3": "VE100200",
       "modifiedtime": "20260311100340"
-    },
-    {
-      "contentid": "131566",
-      "contenttypeid": "28",
-      "title": "사이언스대덕골프장",
-      "addr1": "대전광역시 유성구 유성대로1689번길 69",
-      "mapx": 127.393186125567,
-      "mapy": 36.4032980073403,
-      "lDongRegnCd": "30",
-      "lDongSignguCd": "200",
-      "lclsSystm1": "LS",
-      "lclsSystm2": "LS01",
-      "lclsSystm3": "LS010400",
-      "modifiedtime": "20260212172109"
     },
     {
       "contentid": "2730065",

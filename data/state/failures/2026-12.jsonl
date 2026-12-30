@@ -5206,3 +5206,5 @@
 {"at":"2026-12-30T05:41:00.649+09:00","source":"aux_visitors","code":"NET_UND_ERR_CONNECT_TIMEOUT","message":"요청 실패"}
 {"at":"2026-12-30T05:41:00.649+09:00","source":"aux_events","code":"NET_UND_ERR_CONNECT_TIMEOUT","message":"요청 실패"}
 {"at":"2026-12-30T05:41:00.649+09:00","source":"aux_holidays","code":"NET_UND_ERR_CONNECT_TIMEOUT","message":"요청 실패"}
+{"at":"2026-12-31T03:18:01.251+09:00","source":"seoul_citydata","areaCd":"POI094","code":"INFO-000","message":"정상 처리되었습니다."}
+{"at":"2026-12-31T03:18:01.251+09:00","source":"seoul_citydata","areaCd":"POI095","code":"INFO-000","message":"정상 처리되었습니다."}

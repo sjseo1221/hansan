@@ -171,3 +171,4 @@
 {"at":"2027-01-01T05:40:49.716+09:00","source":"tour_hub","signguCd":"51810","code":"EMPTY","message":"빈 응답"}
 {"at":"2027-01-01T05:40:49.716+09:00","source":"tour_hub","signguCd":"51820","code":"EMPTY","message":"빈 응답"}
 {"at":"2027-01-01T05:40:49.716+09:00","source":"tour_hub","signguCd":"51830","code":"EMPTY","message":"빈 응답"}
+{"at":"2027-01-01T07:18:04.971+09:00","source":"seoul_citydata","areaCd":"POI003","code":"INFO-000","message":"정상 처리되었습니다."}
